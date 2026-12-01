@@ -24,7 +24,7 @@ jobs:
     runs-on: ubuntu-latest
     env:
       # Mets ici la même version que celle affichée par `hugo version` sur ton Mac
-      HUGO_VERSION: 0.152.2
+      HUGO_VERSION: 0.169.0
     steps:
       - name: Installer Hugo (extended)
         run: |

@@ -1,9 +1,10 @@
 # CoursUXDesign
 # Machine Learning: Foundations and Practice
-
+<!--
 **[Read the course online](https://pierrelebailly.github.io/Machine-Learning-foundation-and-practice/course/)**
 
 **[Open the presentation in your browser](https://pierrelebailly.github.io/Machine-Learning-foundation-and-practice/machine-learning.html)**
+votre commentaire -->
 
 A hands-on introduction to machine learning for engineering students. Start by framing a problem and preparing data, then train, compare, and evaluate models on examples such as Titanic survival and California housing prices.
 
