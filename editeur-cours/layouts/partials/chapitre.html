@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ .Title }} — {{ .Site.Title }}{{ end }}</title>
+  <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ "css/chapitres.css" | relURL }}?v={{ now.Unix }}">
+  <link rel="stylesheet" href="{{ "css/taille-texte.css" | relURL }}?v={{ now.Unix }}">
+  <script defer src="{{ "js/taille-texte.js" | relURL }}?v={{ now.Unix }}"></script>
+  {{ if hugo.IsServer }}<script defer src="{{ "js/editer.js" | relURL }}?v={{ now.Unix }}"></script>{{ end }}
+  <script defer src="{{ "js/speaker-sync.js" | relURL }}?v={{ now.Unix }}"></script>
+  <script defer src="{{ "js/derniere-lecture.js" | relURL }}?v={{ now.Unix }}"></script>
+  {{ partial "rechargement.html" . }}
+</head>
+{{- $sp := "" }}{{ with .OutputFormats.Get "speaker" }}{{ $sp = .RelPermalink }}{{ end }}
+<body data-deck="{{ .RelPermalink }}" data-speaker="{{ $sp }}"{{ if hugo.IsServer }}{{ with .File }} data-source="{{ .Path }}"{{ end }}{{ end }}>
+  <header class="entete">
+    <a class="entete__site" href="{{ "/" | relURL }}">{{ .Site.Title }}</a>
+    {{- if not .IsHome }}
+    <nav class="fil" aria-label="Fil d'Ariane">
+      {{- range .Ancestors.Reverse }}{{ if not .IsHome }}<a href="{{ .RelPermalink }}">{{ .Title }}</a><span>›</span>{{ end }}{{ end }}
+      <strong>{{ .Title }}</strong>
+    </nav>
+    {{- end }}
+    {{- if .IsHome }}
+    <a class="entete__reprise" href="#" hidden>
+      <span class="entete__reprise-titre">Retourner à la dernière lecture</span>
+      <span class="entete__reprise-detail"></span>
+    </a>
+    {{- end }}
+  </header>
+
+  <section class="intro">
+    <h1>{{ .Title }}</h1>
+    {{ with .Description }}<p class="intro__desc">{{ . }}</p>{{ end }}
+    {{ with .Content }}<div class="intro__texte">{{ . }}</div>{{ end }}
+  </section>
+
+  <main class="grille">
+    {{- range .Pages }}
+    {{- $img := partial "vignette.html" . -}}
+    {{- $n := 0 -}}
+    {{- if .IsPage }}{{ $n = len (findRE `(?m)^-{3}\s*$` .RawContent) | add 1 }}{{ end -}}
+    <a class="carte{{ if .IsSection }} carte--chapitre{{ end }}" href="{{ .RelPermalink }}">
+      <div class="carte__vignette"{{ with $img }} style="background-image:url('{{ . }}')"{{ end }}>
+        <div class="carte__bandeau">{{ .Title }}</div>
+        {{- if .IsSection }}<span class="carte__badge">Chapitre · {{ len .Pages }} sujets</span>{{ end }}
+      </div>
+      <div class="carte__pied">
+        <span class="carte__titre">{{ .Title }}</span>
+        <span class="carte__meta">{{ if .IsPage }}{{ $n }} slides{{ else }}{{ len .Pages }} sujets{{ end }}{{ with .Description }} · {{ . }}{{ end }}</span>
+      </div>
+    </a>
+    {{- end }}
+  </main>
+
+  <footer class="pied">© {{ now.Year }} {{ .Site.Params.author }}
+    <span class="pied__diag" title="Dossier réellement utilisé par hugo server">· Projet : <code>{{ hugo.WorkingDir }}</code> · page générée le {{ now.Format "02/01/2006 à 15:04:05" }}</span>
+  </footer>
+</body>
+</html>

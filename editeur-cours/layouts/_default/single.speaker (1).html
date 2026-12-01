@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Speaker — {{ .Title }}</title>
+  <link href="https://fonts.googleapis.com/css?family=Roboto:400,500,700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ "css/speaker.css" | relURL }}?v={{ now.Unix }}">
+  <link rel="stylesheet" href="{{ "css/taille-texte.css" | relURL }}?v={{ now.Unix }}">
+  <script defer src="{{ "js/taille-texte.js" | relURL }}?v={{ now.Unix }}"></script>
+  {{ if hugo.IsServer }}<script defer src="{{ "js/editer.js" | relURL }}?v={{ now.Unix }}"></script>{{ end }}
+  <script defer src="{{ "js/speaker-sync.js" | relURL }}?v={{ now.Unix }}"></script>
+  <script defer src="{{ "js/derniere-lecture.js" | relURL }}?v={{ now.Unix }}"></script>
+  {{ partial "rechargement.html" . }}
+</head>
+
+<body class="speaker-view" data-deck="{{ (.OutputFormats.Get "html").RelPermalink }}"{{ if hugo.IsServer }}{{ with .File }} data-source="{{ .Path }}"{{ end }}{{ end }}>
+
+{{/* ------------------------------------------------------------
+     Découpage identique à la présentation : une slide = un bloc
+     entre deux <hr>
+     ------------------------------------------------------------ */}}
+{{ $content := replace .Content "<hr>" "<hr />" }}
+{{ $slides := split $content "<hr />" }}
+{{ $total := len $slides }}
+
+{{/* Titres de toutes les slides (pour « Suivante : ») */}}
+{{ $titres := slice }}
+{{ range $i, $s := $slides }}
+  {{ $sans := replaceRE `(?s)<details class="teacher-notes">.*?</details>` "" $s }}
+  {{ $t := index (findRE `(?s)<h[1-3][^>]*>.*?</h[1-3]>` $sans 1) 0 }}
+  {{ $titre := printf "Slide %d" (add $i 1) }}
+  {{ $repere := index (findRE `<!-- =+ SLIDE [0-9]+ · .*? =+ -->` $s 1) 0 }}
+  {{ with $t }}{{ $titre = . | plainify | htmlUnescape | strings.TrimSpace }}{{ else }}{{ with $repere }}
+    {{ $titre = replaceRE `^<!-- =+ SLIDE [0-9]+ · (.*?) =+ -->$` "$1" . }}{{ else }}
+    {{ with index (findRE `(?s)<p>.*?</p>` $sans 1) 0 }}
+      {{ $p := . | plainify | htmlUnescape | strings.TrimSpace }}
+      {{ if $p }}{{ $titre = truncate 70 $p }}{{ end }}
+    {{ end }}
+  {{ end }}{{ end }}
+  {{ $titres = $titres | append $titre }}
+{{ end }}
+
+{{/* Icônes des rubriques de notes */}}
+{{ $ico := dict
+  "dire"      `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v10H9l-5 4z"/></svg>`
+  "exemple"   `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></svg>`
+  "question"  `<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6V14M12 17.2v.1"/></svg>`
+  "animation" `<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.4"/><path d="M3 19c.5-3.2 3-5 6-5s5.5 1.8 6 5M14.5 15c2.6-.6 5.6.6 6.5 4"/></svg>`
+  "image"     `<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-8 8"/></svg>`
+  "texte"     `<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9h10M7 13h10M7 17h6"/></svg>`
+}}
+
+<aside class="marge" aria-hidden="true"><span>Speaker</span></aside>
+
+<aside class="apercu-suivante" data-deck="{{ (.OutputFormats.Get "html").RelPermalink }}" aria-label="Slide suivante">
+  <span class="apercu-suivante__label">Suivante</span>
+  <div class="apercu-carte">
+    <div class="apercu-carte__vignette">
+      <iframe title="Slide suivante" tabindex="-1" aria-hidden="true"></iframe>
+      <span class="apercu-carte__fin">Fin du sujet</span>
+    </div>
+    <div class="apercu-carte__pied">
+      <span class="apercu-carte__titre"></span>
+      <span class="apercu-carte__meta"></span>
+    </div>
+  </div>
+</aside>
+
+<header class="entete">
+  <span class="entete__deck">{{ range .Ancestors.Reverse }}{{ if not .IsHome }}{{ partial "libelle.html" . }} / {{ end }}{{ end }}{{ partial "libelle.html" . }}</span>
+  <span class="entete__aide">← → pour naviguer</span>
+</header>
+
+<main id="speaker-notes">
+{{ range $index, $slide := $slides }}
+  {{ $n := add $index 1 }}
+  {{ $notes := index (findRE `(?s)<details class="teacher-notes">.*?</details>` $slide 1) 0 }}
+
+  <section class="speaker-note" data-slide="{{ $n }}"{{ if ne $index 0 }} hidden{{ end }}>
+
+    <div class="ligne-titre">
+      <h1>{{ index $titres $index }}</h1>
+      <span class="numero"><b>{{ $n }}</b> / {{ $total }}</span>
+    </div>
+    {{ if lt $n $total }}<p class="suivante">Suivante : {{ index $titres $n }}</p>{{ end }}
+
+    <div class="speaker-content">
+      {{ with $notes }}
+        {{ $h := . }}
+        {{ $h = replaceRE `(?s)<summary>.*?</summary>` "" $h }}
+        {{ $h = replaceRE `<details[^>]*>` `<div class="notes">` $h }}
+        {{ $h = replace $h "</details>" "</div>" }}
+        {{ $h = replaceRE `<p>\s*<strong>\s*À dire\s*:?\s*</strong>\s*</p>` (printf `<h3 class="rubrique rubrique--dire">%s<span>À dire</span></h3>` (index $ico "dire")) $h }}
+        {{ $h = replaceRE `<p>\s*<strong>\s*Exemple\s*:?\s*</strong>\s*</p>` (printf `<h3 class="rubrique rubrique--exemple">%s<span>Exemple</span></h3>` (index $ico "exemple")) $h }}
+        {{ $h = replaceRE `<p>\s*<strong>\s*Question\s*/\s*relance\s*:?\s*</strong>\s*</p>` (printf `<h3 class="rubrique rubrique--question">%s<span>Question / relance</span></h3>` (index $ico "question")) $h }}
+        {{ $h = replaceRE `<p>\s*<strong>\s*Point d(?:'|&rsquo;|’)animation\s*:?\s*</strong>\s*</p>` (printf `<h3 class="rubrique rubrique--animation">%s<span>Point d’animation</span></h3>` (index $ico "animation")) $h }}
+        {{ $h = replaceRE `<p>\s*<strong>\s*Prompt image\s*</strong>\s*</p>` (printf `<h3 class="rubrique rubrique--image">%s<span>Prompt image</span></h3>` (index $ico "image")) $h }}
+        {{ $h = replaceRE `<p>\s*<strong>\s*Texte de la slide\s*</strong>\s*</p>` (printf `<h3 class="rubrique rubrique--texte">%s<span>Texte de la slide</span></h3>` (index $ico "texte")) $h }}
+        {{ $h | safeHTML }}
+      {{ else }}
+        <p class="vide">Aucune note pour cette slide.</p>
+      {{ end }}
+    </div>
+  </section>
+{{ end }}
+</main>
+
+</body>
+</html>

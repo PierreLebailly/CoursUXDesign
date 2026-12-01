@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Speaker — Incertitude et erreur</title>
+  <link href="https://fonts.googleapis.com/css?family=Roboto:400,500,700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/speaker.css?v=1793553490">
+  <link rel="stylesheet" href="/css/taille-texte.css?v=1793553490">
+  <script defer src="/js/taille-texte.js?v=1793553490"></script>
+  <script defer src="/js/speaker-sync.js?v=1793553490"></script>
+  <meta name="generation" content="1793553490927105000">
+<script>
+(function () {
+  var moi = document.querySelector('meta[name="generation"]').content, enCours = false;
+  setInterval(function () {
+    if (enCours || document.hidden) return; enCours = true;
+    fetch(location.pathname + "?_=" + Date.now(), { cache: "no-store" })
+      .then(function (r) { return r.ok ? r.text() : null; })
+      .then(function (t) {
+        var m = t && t.match(/<meta name="generation" content="(\d+)"/);
+        if (m && m[1] !== moi) location.reload();
+      })
+      .catch(function () {})             
+      .then(function () { enCours = false; });
+  }, 1200);
+})();
+</script>
+</head>
+
+<body class="speaker-view" data-deck="/13-ux-ia-2/04-incertitude-et-erreur/">
+
+
+
+
+
+
+
+
+
+  
+  
+  
+  
+  
+  
+
+  
+  
+  
+  
+  
+  
+
+  
+  
+  
+  
+  
+  
+
+  
+  
+  
+  
+  
+  
+
+  
+  
+  
+  
+  
+  
+
+
+
+
+
+<aside class="marge" aria-hidden="true"><span>Speaker</span></aside>
+
+<aside class="apercu-suivante" data-deck="/13-ux-ia-2/04-incertitude-et-erreur/" aria-label="Slide suivante">
+  <span class="apercu-suivante__label">Suivante</span>
+  <div class="apercu-carte">
+    <div class="apercu-carte__vignette">
+      <iframe title="Slide suivante" tabindex="-1" aria-hidden="true"></iframe>
+      <span class="apercu-carte__fin">Fin du sujet</span>
+    </div>
+    <div class="apercu-carte__pied">
+      <span class="apercu-carte__titre"></span>
+      <span class="apercu-carte__meta"></span>
+    </div>
+  </div>
+</aside>
+
+<header class="entete">
+  <span class="entete__deck">13 · L&#39;UX-IA 8 / 04 · Incertitude et erreur</span>
+  <span class="entete__aide">← → pour naviguer</span>
+</header>
+
+<main id="speaker-notes">
+
+  
+  
+
+  <section class="speaker-note" data-slide="1">
+
+    <div class="ligne-titre">
+      <h1>Incertitude et erreur</h1>
+      <span class="numero"><b>1</b> / 5</span>
+    </div>
+    <p class="suivante">Suivante : L’IA peut se tromper</p>
+
+    <div class="speaker-content">
+      
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        <div class="notes">
+
+<h3 class="rubrique rubrique--image"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-8 8"/></svg><span>Prompt image</span></h3>
+<p>Fichier : <code>images/s01.jpeg</code> · format 16:9</p>
+<p>Image file name: s01.jpeg — save the generated image as s01.jpeg. Inside a grand natural-history museum hall, a humanoid robot curator proudly unveils, on a marble pedestal under a spotlight, a life-size chimera it has confidently reconstructed: the elegant body of a stag topped with the calm, realistic head of a middle-aged man, flawlessly rendered, perfectly lit and utterly convincing at first glance, yet plainly wrong. Subtle clues betray the error: one antler grows out of the man&rsquo;s ear, a front hoof ends in human fingers, faint glowing digital glitch fragments flicker along the seam of the neck. The robot pulls away a velvet drape with a satisfied, confident gesture, a small holographic seal of approval floating above the pedestal; around it, mounted skeletons and display cases fade into soft shadow. A plausible, fluent, convincing… and false creation. Cover image: full-frame composition; the action may be centered, symmetrical or face-to-face. Warm natural light, soft golden tones, deep museum shadows. Photorealistic cinematic 3D render, 16:9 widescreen aspect ratio. Realistic humanoid robots: white ceramic and brushed-metal plating, visible mechanical joints and cables, thin glowing cyan light seams. Soft volumetric lighting, shallow depth of field, high detail. No text, no letters, no logos, no labels on the display cases.</p>
+</div>
+      
+    </div>
+  </section>
+
+  
+  
+
+  <section class="speaker-note" data-slide="2" hidden>
+
+    <div class="ligne-titre">
+      <h1>L’IA peut se tromper</h1>
+      <span class="numero"><b>2</b> / 5</span>
+    </div>
+    <p class="suivante">Suivante : Concevoir l’incertitude</p>
+
+    <div class="speaker-content">
+      
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        <div class="notes">
+
+<h3 class="rubrique rubrique--dire"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v10H9l-5 4z"/></svg><span>À dire</span></h3>
+<p>Une erreur crédible est souvent plus dangereuse qu&rsquo;une erreur absurde.</p>
+<h3 class="rubrique rubrique--exemple"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></svg><span>Exemple</span></h3>
+<p>Une référence bibliographique inexistante mais parfaitement présentée.</p>
+<h3 class="rubrique rubrique--question"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6V14M12 17.2v.1"/></svg><span>Question / relance</span></h3>
+<blockquote>
+<p>Qu&rsquo;est-ce qui vous fait douter d&rsquo;une réponse de ChatGPT ?</p>
+</blockquote>
+<h3 class="rubrique rubrique--animation"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.4"/><path d="M3 19c.5-3.2 3-5 6-5s5.5 1.8 6 5M14.5 15c2.6-.6 5.6.6 6.5 4"/></svg><span>Point d’animation</span></h3>
+<p>Lister les signaux de doute.</p>
+<h3 class="rubrique rubrique--image"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-8 8"/></svg><span>Prompt image</span></h3>
+<p>Fichier : <code>images/s02.jpeg</code> · format 16:9</p>
+<p>Image file name: s02.jpeg — save the generated image as s02.jpeg. In a bright desert, a humanoid robot and a traveler stand close together in the right half of the frame; the robot confidently shows a holographic map, and the path it points to leads toward the center, to a mirage shimmering in the heat haze. Composition: all the actors (people, humanoid robots, hands) are gathered close together within the right half of the frame, and the object of their action stays in that half too, reaching the center of the image at most; never place a person and a robot on opposite sides of the image, and never have figures facing or looking at each other across the frame; the whole left half, and especially its outer third, stays calm, uncluttered and softly out of focus, with a plain background, leaving free space for a text block. Warm natural light, soft golden tones. Photorealistic cinematic 3D render, 16:9 widescreen aspect ratio. Realistic humanoid robots: white ceramic and brushed-metal plating, visible mechanical joints and cables, thin glowing cyan light seams. Soft volumetric lighting, shallow depth of field, high detail. No text, no letters, no logos.</p>
+</div>
+      
+    </div>
+  </section>
+
+  
+  
+
+  <section class="speaker-note" data-slide="3" hidden>
+
+    <div class="ligne-titre">
+      <h1>Concevoir l’incertitude</h1>
+      <span class="numero"><b>3</b> / 5</span>
+    </div>
+    <p class="suivante">Suivante : L’erreur devient une interaction</p>
+
+    <div class="speaker-content">
+      
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        <div class="notes">
+
+<h3 class="rubrique rubrique--dire"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v10H9l-5 4z"/></svg><span>À dire</span></h3>
+<p>L&rsquo;incertitude doit aider à décider. Un score numérique peut donner une fausse précision.</p>
+<h3 class="rubrique rubrique--exemple"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></svg><span>Exemple</span></h3>
+<p>Proposer deux interprétations et demander à l&rsquo;utilisateur de préciser son intention.</p>
+<h3 class="rubrique rubrique--question"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6V14M12 17.2v.1"/></svg><span>Question / relance</span></h3>
+<blockquote>
+<p>« 82 % de confiance » : utile dans quel contexte ?</p>
+</blockquote>
+<h3 class="rubrique rubrique--animation"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.4"/><path d="M3 19c.5-3.2 3-5 6-5s5.5 1.8 6 5M14.5 15c2.6-.6 5.6.6 6.5 4"/></svg><span>Point d’animation</span></h3>
+<p>Comparer santé, création, administration et divertissement.</p>
+<h3 class="rubrique rubrique--image"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-8 8"/></svg><span>Prompt image</span></h3>
+<p>Fichier : <code>images/s03.jpeg</code> · format 16:9</p>
+<p>Image file name: s03.jpeg — save the generated image as s03.jpeg. A humanoid robot and a person standing close together in the left half of the frame; the robot holds a holographic compass whose needle wavers, translucent probability clouds and alternative routes float toward the center, and the person compares the options. Composition: all the actors (people, humanoid robots, hands) are gathered close together within the left half of the frame, and the object of their action stays in that half too, reaching the center of the image at most; never place a person and a robot on opposite sides of the image, and never have figures facing or looking at each other across the frame; the whole right half, and especially its outer third, stays calm, uncluttered and softly out of focus, with a plain background, leaving free space for a text block. Dark moody background with teal and magenta neon rim lights. Photorealistic cinematic 3D render, 16:9 widescreen aspect ratio. Realistic humanoid robots: white ceramic and brushed-metal plating, visible mechanical joints and cables, thin glowing cyan light seams. Soft volumetric lighting, shallow depth of field, high detail. No text, no letters, no logos.</p>
+</div>
+      
+    </div>
+  </section>
+
+  
+  
+
+  <section class="speaker-note" data-slide="4" hidden>
+
+    <div class="ligne-titre">
+      <h1>L’erreur devient une interaction</h1>
+      <span class="numero"><b>4</b> / 5</span>
+    </div>
+    <p class="suivante">Suivante : Exemple — Transaction suspecte</p>
+
+    <div class="speaker-content">
+      
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        <div class="notes">
+
+<h3 class="rubrique rubrique--dire"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v10H9l-5 4z"/></svg><span>À dire</span></h3>
+<p>Une erreur IA doit devenir un parcours de récupération.</p>
+<h3 class="rubrique rubrique--exemple"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></svg><span>Exemple</span></h3>
+<p>Une IA classe un document dans la mauvaise catégorie et permet de corriger cette catégorie.</p>
+<h3 class="rubrique rubrique--question"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6V14M12 17.2v.1"/></svg><span>Question / relance</span></h3>
+<blockquote>
+<p>Quel contrôle donneriez-vous à l&rsquo;utilisateur ?</p>
+</blockquote>
+<h3 class="rubrique rubrique--animation"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.4"/><path d="M3 19c.5-3.2 3-5 6-5s5.5 1.8 6 5M14.5 15c2.6-.6 5.6.6 6.5 4"/></svg><span>Point d’animation</span></h3>
+<p>Faire dessiner un parcours d&rsquo;erreur.</p>
+<h3 class="rubrique rubrique--image"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-8 8"/></svg><span>Prompt image</span></h3>
+<p>Fichier : <code>images/s04.jpeg</code> · format 16:9</p>
+<p>Image file name: s04.jpeg — save the generated image as s04.jpeg. A humanoid robot and a person standing close together in the right half of the frame, correcting a mistake together on a large glass board that extends toward the center: the robot erases a glowing wrong line while the person draws the right one. Composition: all the actors (people, humanoid robots, hands) are gathered close together within the right half of the frame, and the object of their action stays in that half too, reaching the center of the image at most; never place a person and a robot on opposite sides of the image, and never have figures facing or looking at each other across the frame; the whole left half, and especially its outer third, stays calm, uncluttered and softly out of focus, with a plain background, leaving free space for a text block. Light, airy background (soft grey, white or pale blue). Photorealistic cinematic 3D render, 16:9 widescreen aspect ratio. Realistic humanoid robots: white ceramic and brushed-metal plating, visible mechanical joints and cables, thin glowing cyan light seams. Soft volumetric lighting, shallow depth of field, high detail. No text, no letters, no logos.</p>
+</div>
+      
+    </div>
+  </section>
+
+  
+  
+
+  <section class="speaker-note" data-slide="5" hidden>
+
+    <div class="ligne-titre">
+      <h1>Exemple — Transaction suspecte</h1>
+      <span class="numero"><b>5</b> / 5</span>
+    </div>
+    
+
+    <div class="speaker-content">
+      
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        <div class="notes">
+
+<h3 class="rubrique rubrique--dire"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v10H9l-5 4z"/></svg><span>À dire</span></h3>
+<p>Il faut fournir suffisamment d&rsquo;informations pour agir sans révéler inutilement des détails sensibles.</p>
+<h3 class="rubrique rubrique--exemple"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></svg><span>Exemple</span></h3>
+<p>« Cette transaction est inhabituelle pour votre compte. Vérifiez le montant et le commerçant. »</p>
+<h3 class="rubrique rubrique--question"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6V14M12 17.2v.1"/></svg><span>Question / relance</span></h3>
+<blockquote>
+<p>Que faut-il expliquer, et que vaut-il mieux ne pas afficher ?</p>
+</blockquote>
+<h3 class="rubrique rubrique--animation"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.4"/><path d="M3 19c.5-3.2 3-5 6-5s5.5 1.8 6 5M14.5 15c2.6-.6 5.6.6 6.5 4"/></svg><span>Point d’animation</span></h3>
+<p>Distinguer transparence, sécurité et confidentialité.</p>
+<h3 class="rubrique rubrique--image"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-8 8"/></svg><span>Prompt image</span></h3>
+<p>Fichier : <code>images/s05.jpeg</code> · format 16:9</p>
+<p>Image file name: s05.jpeg — save the generated image as s05.jpeg. A café counter: in the left half of the frame, a payment terminal shows a gentle orange alert icon, a customer&rsquo;s hand holds a bank card, and a small robotic assistant arm right next to it offers an alternative option on a second screen toward the center. Composition: all the actors (people, humanoid robots, hands) are gathered close together within the left half of the frame, and the object of their action stays in that half too, reaching the center of the image at most; never place a person and a robot on opposite sides of the image, and never have figures facing or looking at each other across the frame; the whole right half, and especially its outer third, stays calm, uncluttered and softly out of focus, with a plain background, leaving free space for a text block. Warm natural light, soft golden tones. Photorealistic cinematic 3D render, 16:9 widescreen aspect ratio. Realistic humanoid robots: white ceramic and brushed-metal plating, visible mechanical joints and cables, thin glowing cyan light seams. Soft volumetric lighting, shallow depth of field, high detail. No text, no letters, no logos.</p>
+</div>
+      
+    </div>
+  </section>
+
+</main>
+
+</body>
+</html>

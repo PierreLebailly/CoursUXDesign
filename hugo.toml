@@ -1,0 +1,45 @@
+baseURL = "http://localhost/"
+locale = "fr-fr"
+title = "UX Design — Cours Ingémédia"
+theme = "hugo-webslides"
+disableKinds = ["sitemap", "RSS", "taxonomy", "term"]
+
+[params]
+  author = "Pierre Lebailly"
+  # Version du cours : affichée dans le pied de chaque slide. Historique : CHANGELOG.md
+  version = "1.2"
+  description = "Cours d'UX Design et d'UX & IA"
+
+[params.webslides]
+  banner = false
+  slideshow = true
+  vertical = false
+  autoslide = false
+  changeOnClick = false
+  disableLoop = false
+  minWheelDelta = 40
+  disableNavigateOnScroll = false
+  scrollWait = 450
+  slideOffset = 50
+  hideIndex = false
+
+# Chaque deck (index.md) produit aussi une vue speaker : <deck>/speaker.html
+[outputFormats.speaker]
+  mediaType = "text/html"
+  baseName = "speaker"
+  isHTML = true
+  permalinkable = false
+  notAlternative = true
+
+[outputs]
+  home = ["html", "speaker"]
+  section = ["html", "speaker"]
+  page = ["html", "speaker"]
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.parser]
+      [markup.goldmark.parser.attribute]
+        block = true
+    [markup.goldmark.renderer]
+      unsafe = true

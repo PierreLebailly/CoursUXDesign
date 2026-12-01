@@ -1,0 +1,118 @@
+/* Vue speaker — contrastes adoucis */
+:root {
+  --fond: #23252b;
+  --fond-marge: #1b1d22;
+  --texte: #d6d8de;
+  --doux: #9095a1;
+  --trait: #3a3d46;
+  --accent: #5cc3b8;
+  --dire: #7fb4e8;
+  --exemple: #e6c36a;
+  --question: #e89a7f;
+  --animation: #9ccf8a;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: var(--fond); color: var(--texte); }
+body {
+  font-family: Roboto, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  padding: 0 64px 64px 128px;
+}
+
+/* Bandeau vertical « SPEAKER » dans la marge gauche */
+.marge {
+  position: fixed; top: 0; bottom: 0; left: 0; width: 72px;
+  background: var(--fond-marge);
+  border-right: 1px solid var(--trait);
+  display: flex; align-items: center; justify-content: center;
+}
+.marge span {
+  writing-mode: vertical-rl; transform: rotate(180deg);
+  letter-spacing: .5em; text-transform: uppercase;
+  font-size: 15px; font-weight: 700; color: var(--accent);
+}
+
+.entete {
+  display: flex; justify-content: space-between; align-items: baseline;
+  max-width: 1100px; margin: 0 auto; padding: 22px 0 14px;
+  color: var(--doux); font-size: 17px;
+}
+.entete__deck { font-weight: 500; }
+.entete__aide { font-size: 14px; opacity: .7; }
+
+.speaker-note { max-width: 1100px; margin: 0 auto; }
+.speaker-note[hidden] { display: none; }
+
+/* Titre de la slide + numéro sur la même ligne */
+.ligne-titre {
+  display: flex; align-items: baseline; justify-content: space-between; gap: 24px;
+  padding: 18px 0 14px; border-bottom: 1px solid var(--trait);
+}
+.ligne-titre h1 { margin: 0; font-size: 36px; line-height: 1.2; font-weight: 700; color: #e9ebef; }
+.numero { flex: none; font-size: 26px; color: var(--doux); font-variant-numeric: tabular-nums; }
+.numero b { color: var(--accent); font-size: 34px; }
+.suivante { margin: 10px 0 0; font-size: 16px; color: var(--doux); }
+
+/* Notes */
+.speaker-content { font-size: 26px; line-height: 1.45; padding-top: 8px; }
+.speaker-content details, .speaker-content details > * { display: block; }
+.speaker-content summary { display: none; }
+.speaker-content p { margin: 0 0 14px; }
+.speaker-content blockquote { margin: 0 0 14px; padding: 2px 0 2px 20px; border-left: 3px solid var(--trait); color: #e3e5ea; font-style: italic; }
+.speaker-content blockquote p { margin: 0; }
+.speaker-content a { color: var(--accent); }
+.speaker-content strong { color: #eceef2; }
+.vide { color: var(--doux); font-style: italic; }
+
+/* Rubriques : À dire / Exemple / Question / Point d'animation */
+.rubrique {
+  display: flex; align-items: center; gap: 10px;
+  margin: 22px 0 4px; font-size: 19px; font-weight: 700;
+  text-transform: uppercase; letter-spacing: .06em;
+}
+.rubrique svg { width: 24px; height: 24px; flex: none; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.rubrique--dire { color: var(--dire); }
+.rubrique--exemple { color: var(--exemple); }
+.rubrique--question { color: var(--question); }
+.rubrique--animation { color: var(--animation); }
+.rubrique--texte { color: var(--doux); }
+.rubrique + p, .rubrique + blockquote { margin-top: 0; }
+
+/* Vue speaker d'un chapitre / de l'accueil */
+.speaker-chapitre .numero { font-size: 18px; text-transform: uppercase; letter-spacing: .12em; color: var(--accent); }
+.speaker-chapitre .intro { color: var(--doux); font-size: 22px; margin-bottom: 18px; }
+.sommaire { margin: 8px 0 0; padding: 0 0 0 1.4em; }
+.sommaire li { padding: 10px 0; border-bottom: 1px solid var(--trait); }
+.sommaire li::marker { color: var(--accent); font-weight: 700; }
+.sommaire__titre { display: block; font-size: 24px; color: #e3e5ea; }
+.sommaire__meta { display: block; font-size: 15px; color: var(--doux); margin-top: 2px; }
+.rubrique--image { color: #c9a6ff; }
+.rubrique--image ~ p code { font-size: .8em; }
+
+/* Titre de la slide toujours visible quand on fait défiler les notes */
+.ligne-titre { position: sticky; top: 0; z-index: 10; background: var(--fond); }
+
+/* Slide suivante : carte façon galerie (non cliquable) dans la marge de droite */
+:root { --marge-d: 380px; --carte-l: 340px; }
+body { padding-right: calc(var(--marge-d) + 40px); }
+.suivante { display: none; }
+.apercu-suivante {
+  position: fixed; top: 0; right: 0; bottom: 0; width: var(--marge-d); z-index: 20;
+  background: var(--fond-marge); border-left: 1px solid var(--trait);
+  padding: 22px 20px; display: flex; flex-direction: column; gap: 10px;
+  pointer-events: none; user-select: none;
+}
+.apercu-suivante__label { font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: var(--accent); font-weight: 700; }
+.apercu-carte { display: flex; flex-direction: column; background: #1c1c20; border: 1px solid var(--trait); border-radius: 12px; overflow: hidden; }
+.apercu-carte__vignette { position: relative; width: var(--carte-l); height: calc(var(--carte-l) * 9 / 16); overflow: hidden; background: linear-gradient(135deg, #26344f, #141416 70%); }
+.apercu-carte__vignette iframe {
+  position: absolute; top: 0; left: 0; width: 1280px; height: 720px; border: 0;
+  transform: scale(calc(340 / 1280)); transform-origin: 0 0;
+}
+.apercu-carte__fin { position: absolute; inset: 0; display: none; align-items: center; justify-content: center; color: var(--doux); font-size: 15px; }
+.apercu-carte__pied { padding: 12px 14px 14px; display: flex; flex-direction: column; gap: 4px; }
+.apercu-carte__titre { font-weight: 500; font-size: 16px; color: #ececf0; line-height: 1.3; }
+.apercu-carte__meta { color: var(--doux); font-size: 13px; }
+.apercu-suivante--fin iframe { visibility: hidden; }
+.apercu-suivante--fin .apercu-carte__fin { display: flex; }
+@media (max-width: 1100px) { :root { --marge-d: 300px; --carte-l: 260px; } .apercu-carte__vignette iframe { transform: scale(calc(260 / 1280)); } }

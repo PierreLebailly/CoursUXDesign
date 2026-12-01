@@ -1,0 +1,727 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Speaker — Qualifier la UX</title>
+  <link href="https://fonts.googleapis.com/css?family=Roboto:400,500,700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/speaker.css?v=1795017119">
+  <link rel="stylesheet" href="/css/taille-texte.css?v=1795017119">
+  <script defer src="/js/taille-texte.js?v=1795017119"></script>
+  <script defer src="/js/editer.js?v=1795017119"></script>
+  <script defer src="/js/speaker-sync.js?v=1795017119"></script>
+  <meta name="generation" content="1795017119156604000">
+<script>
+(function () {
+  var moi = document.querySelector('meta[name="generation"]').content, enCours = false;
+  setInterval(function () {
+    if (enCours || document.hidden) return; enCours = true;
+    fetch(location.pathname + "?_=" + Date.now(), { cache: "no-store" })
+      .then(function (r) { return r.ok ? r.text() : null; })
+      .then(function (t) {
+        var m = t && t.match(/<meta name="generation" content="(\d+)"/);
+        if (m && m[1] !== moi) location.reload();
+      })
+      .catch(function () {})             
+      .then(function () { enCours = false; });
+  }, 1200);
+})();
+</script>
+</head>
+
+<body class="speaker-view" data-deck="/07-qualifier-la-ux/" data-source="07-qualifier-la-ux/index.md">
+
+
+
+
+
+
+
+
+
+  
+  
+  
+  
+  
+  
+
+  
+  
+  
+  
+  
+    
+  
+
+  
+  
+  
+  
+  
+    
+  
+
+  
+  
+  
+  
+  
+    
+  
+
+  
+  
+  
+  
+  
+    
+  
+
+  
+  
+  
+  
+  
+    
+  
+
+  
+  
+  
+  
+  
+    
+  
+
+  
+  
+  
+  
+  
+    
+  
+
+  
+  
+  
+  
+  
+    
+  
+
+  
+  
+  
+  
+  
+    
+  
+
+  
+  
+  
+  
+  
+    
+  
+
+  
+  
+  
+  
+  
+    
+  
+
+  
+  
+  
+  
+  
+    
+  
+
+  
+  
+  
+  
+  
+    
+  
+
+  
+  
+  
+  
+  
+    
+  
+
+
+
+
+
+<aside class="marge" aria-hidden="true"><span>Speaker</span></aside>
+
+<aside class="apercu-suivante" data-deck="/07-qualifier-la-ux/" aria-label="Slide suivante">
+  <span class="apercu-suivante__label">Suivante</span>
+  <div class="apercu-carte">
+    <div class="apercu-carte__vignette">
+      <iframe title="Slide suivante" tabindex="-1" aria-hidden="true"></iframe>
+      <span class="apercu-carte__fin">Fin du sujet</span>
+    </div>
+    <div class="apercu-carte__pied">
+      <span class="apercu-carte__titre"></span>
+      <span class="apercu-carte__meta"></span>
+    </div>
+  </div>
+</aside>
+
+<header class="entete">
+  <span class="entete__deck">07 · Qualifier la UX</span>
+  <span class="entete__aide">← → pour naviguer</span>
+</header>
+
+<main id="speaker-notes">
+
+  
+  
+
+  <section class="speaker-note" data-slide="1">
+
+    <div class="ligne-titre">
+      <h1>Qualifier la UX</h1>
+      <span class="numero"><b>1</b> / 15</span>
+    </div>
+    <p class="suivante">Suivante : Critères ergonomiques · Guides heuristiques</p>
+
+    <div class="speaker-content">
+      
+        <p class="vide">Aucune note pour cette slide.</p>
+      
+    </div>
+  </section>
+
+  
+  
+
+  <section class="speaker-note" data-slide="2" hidden>
+
+    <div class="ligne-titre">
+      <h1>Critères ergonomiques · Guides heuristiques</h1>
+      <span class="numero"><b>2</b> / 15</span>
+    </div>
+    <p class="suivante">Suivante : #1 – Guidage · Ensemble des moyens pour conseiller,…</p>
+
+    <div class="speaker-content">
+      
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        <div class="notes">
+
+<p><a href="https://www.usabilis.com/criteres-ergonomiques-bastien-et-scapin/" target="_blank" rel="noopener noreferrer">https://www.usabilis.com/criteres-ergonomiques-bastien-et-scapin/</a></p>
+</div>
+      
+    </div>
+  </section>
+
+  
+  
+
+  <section class="speaker-note" data-slide="3" hidden>
+
+    <div class="ligne-titre">
+      <h1>#1 – Guidage · Ensemble des moyens pour conseiller,…</h1>
+      <span class="numero"><b>3</b> / 15</span>
+    </div>
+    <p class="suivante">Suivante : #2 – Charge de travail</p>
+
+    <div class="speaker-content">
+      
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        <div class="notes">
+
+<p>Ils peuvent être explicites : messages, bulles d&rsquo;aide, boîtes de dialogue, … ou implicites fonctions inactives grisées, Call To Action mis évidence, …</p>
+<p>Les sous critères sont</p>
+<p>l’Incitation : permettant à l’utilisateur de savoir et de faire l’action demandée ou dont il a besoin</p>
+<p>le Groupement / Distinction : des objets entres eux, permettant à l’utilisateur de reconnaitre les objets les uns par rapport au autres, par la localisation ou le format. Théorie de la forme – Gestalt principles</p>
+<p>Le Feedback Immédiat permettant à l’utilisateur de savoir que le système a bien pris en compte sa demande ou son action ou de voir ce que le système est en train de faire. Le système doit répondre à toute action de l’utilisateur par le changement dans la présentation de l’interface.</p>
+<p>La Lisibilité :  permettant à l’utilisateur de comprendre facilement l’écran par un texte simple ou des icones, utilisant les bonnes polices, les bons contrastes, la bonne place et bien disposé.</p>
+<p>Site avec des exemples (critère ergonomique n°1, l&rsquo;incitation) : <a href="https://www.qualitystreet.fr/2010/08/04/design-dinterface-et-critere-ergonomique-1-lincitation/" target="_blank" rel="noopener noreferrer">https://www.qualitystreet.fr/2010/08/04/design-dinterface-et-critere-ergonomique-1-lincitation/</a></p>
+</div>
+      
+    </div>
+  </section>
+
+  
+  
+
+  <section class="speaker-note" data-slide="4" hidden>
+
+    <div class="ligne-titre">
+      <h1>#2 – Charge de travail</h1>
+      <span class="numero"><b>4</b> / 15</span>
+    </div>
+    <p class="suivante">Suivante : #3 – Contrôle explicite</p>
+
+    <div class="speaker-content">
+      
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        <div class="notes">
+
+<p>Les charges visées sont la charge perceptive (visuelle), la charge mnésique (mémoire et cognition  ) et la charge physiologique (musculaire)</p>
+<p>Dans le monde du logiciel, la charge physiologique est peu sollicitée, mais attention à ne pas la négliger et ne pas surveiller des points tel que le nombre de lâcher-souris/taper clavier qui sont des mouvements très consommateurs, ainsi que le nombre de clics ou déplacements souris, qui peuvent aboutir à des troubles musculo squelettiques.</p>
+<p>Dilemme #1, est de minimiser au maximum l’information à l’écran pour n’afficher que l’information utile à l’instant t pour la tâche x, tout en, en affichant un maximum pour l’aider dans ses prises de décision.</p>
+<p>Dilemme #2, minimiser le nombre d’interaction ou de demande d’intervention de l’utilisateur pendant la tâche, tout en lui laissant le contrôle de la situation.</p>
+<p>Les sous critères sont</p>
+<p>La Brièveté : exige que le système demande un minimum de travail de lecture et d’étapes à effectuer pour que l’utilisateur accomplisse sa tâche.</p>
+<p>Ce critère est lui-même décomposé en deux sous critères</p>
+<p>La Concision : il s’agit de réduire la charge de travail, en ce qui concerne les éléments individuels d’entrée ou de sortie, pour interagir avec le système.</p>
+<p>Les Actions minimales : il s’agit de réduire au maximum le nombre d’étapes et d’actions à accomplir une tâche. On évitera « le clic inutile » qui par exemple pour une interface est un clic obligatoire pour continuer, sans autre choix possibles</p>
+<p>Densité de l’information : mesure la masse d’informations que l’utilisateur doit traiter. Ce volume doit être réduit pour assurer une interaction plus aisée. On parle de « divulgation progressive » qui consiste à présenter uniquement les éléments nécessaires à un moment donné.</p>
+<p>Astuces : Eviter Clics inutile, penser à enregistrer automatique le travail de l’utilisateur, de pas faire de formulaire trop long, ne pas mettre trop de champs qui ne seront pas bien rempli, memoriser les saisies des utilisateurs….</p>
+<p><strong>Charge de travail</strong></p>
+<ul>
+<li>Brièveté</li>
+<li>Les activités de perception et de mémorisation sont-elles réduites au minimum ?</li>
+<li>Le nombre d&rsquo;options dans les menus est-il raisonnable ?</li>
+<li>Les labels et textes sont-ils concis ?</li>
+<li>Les saisies sont-elles réduites au minimum ?</li>
+<li>Le nombre d&rsquo;étapes pour atteindre un but est-il minimal ?</li>
+<li>Existe-t-il des raccourcis ?</li>
+<li>Densité informationnelle</li>
+<li>L&rsquo;affichage demande-t-il un effort de perception ?</li>
+<li>Y a-t-il des informations inutiles à l&rsquo;écran ?</li>
+<li>Les textes sont ils rédigés de manière simple ?</li>
+</ul>
+</div>
+      
+    </div>
+  </section>
+
+  
+  
+
+  <section class="speaker-note" data-slide="5" hidden>
+
+    <div class="ligne-titre">
+      <h1>#3 – Contrôle explicite</h1>
+      <span class="numero"><b>5</b> / 15</span>
+    </div>
+    <p class="suivante">Suivante : #4 – Adaptabilité · Capacité du système à réagir selon le…</p>
+
+    <div class="speaker-content">
+      
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        <div class="notes">
+
+<p>Les sous critères sont</p>
+<p>Les actions explicites :</p>
+<p>concerne la relation qui existe entre les actions de l&rsquo;utilisateur et les traitements qui seront effectués par l&rsquo;application en réaction à ces actions.</p>
+<p>Il en résulte que seules les opérations explicitement demandées par l&rsquo;utilisateur doivent être effectuées par le système, et que la réponse et l’opération doit être déclenché immédiatement suite à la demande</p>
+<p>Le contrôle utilisateur</p>
+<p>concerne le fait que l&rsquo;utilisateur doit toujours avoir la main et pouvoir contrôler le déroulement d’un traitement effectué par une application comme l’interrompre, le reprendre et annuler LE FAMEUX CONTRÔLE Z</p>
+<p><strong>Contrôle explicite</strong></p>
+<ul>
+<li>Actions explicites</li>
+<li>Contrôle utilisateur</li>
+<li>Les fonctions sont-elles toujours explicitement activées par l&rsquo;utilisateur ?</li>
+<li>Peut-il quitter, abandonner facilement ou interrompre un traitement en cours ?</li>
+<li>L&rsquo;utilisateur peut-il revenir en arrière ?</li>
+<li>L&rsquo;utilisateur maîtrise-t-il tous les traitements réalisés par le système ?</li>
+</ul>
+</div>
+      
+    </div>
+  </section>
+
+  
+  
+
+  <section class="speaker-note" data-slide="6" hidden>
+
+    <div class="ligne-titre">
+      <h1>#4 – Adaptabilité · Capacité du système à réagir selon le…</h1>
+      <span class="numero"><b>6</b> / 15</span>
+    </div>
+    <p class="suivante">Suivante : #5 – Homogénéité / Cohérence</p>
+
+    <div class="speaker-content">
+      
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        <div class="notes">
+
+<p>Plus les manières offertes pour effectuer une action sont nombreuses et plus les chances que l&rsquo;utilisateur maîtrise l&rsquo;une d&rsquo;entre elles sont importantes.</p>
+<p>Un mécanisme unique peut difficilement convenir à la fois à tous les utilisateurs potentiels.</p>
+<p>Les sous critères sont</p>
+<p>La Flexibilité : concerne les moyens mis à la disposition des utilisateurs pour personnaliser l&rsquo;interface afin de tenir compte des préférences, des aptitudes, des habitudes, du contexte d&rsquo;utilisation et de la manière de travailler de chacun d&rsquo;eux.</p>
+<p>Il vise également à offrir à l&rsquo;utilisateur la possibilité d&rsquo;effectuer une tâche de différentes manières, par exemple avec :</p>
+<p>Le menu déroulant, un menu contextuel, une icône ou encore un raccourci clavier.</p>
+<p>Exercice : citez les méthodes que vous connaissez pour la fonction copier/coller … et connaissez vous … ? laquelle utilisez vous et pourquoi ?</p>
+<p>On pourra en préconiser au moins 2, 1 débutant, et une raccourcis clavier, présentée dans la version débutante</p>
+<p>La Prise en compte de l&rsquo;expérience de l&rsquo;utilisateur concerne les moyens mis en œuvre pour respecter le niveau d&rsquo;expérience de l&rsquo;utilisateur de l&rsquo;application ou du site web.</p>
+<p>On pourra noter le « OnBoarding » permettant de présenter à l’utilisateur le fonctionnement d’une fonction lorsqu’il s’agit de sa première fois, voire afficher une aide contextuel en s’apercevant de la répétition d’une action prise en charge par un système plus intelligent, ou encore afficher un journal des dernière améliorations.</p>
+<p><strong>Adaptabilité</strong></p>
+<ul>
+<li>Flexibilité</li>
+<li>Différents moyens sont-ils offerts à l&rsquo;utilisateur pour déclencher les mêmes commandes ?</li>
+<li>Les commandes sont-elles également accessibles au clavier ?</li>
+<li>Prise en compte de l&rsquo;expérience</li>
+<li>L&rsquo;utilisateur peut-il paramétrer le logiciel selon ses préférences ?</li>
+<li>Une alternative rapide est-elle proposée à l&rsquo;utilisation des menus (par exemple des raccourcis clavier) ?</li>
+</ul>
+</div>
+      
+    </div>
+  </section>
+
+  
+  
+
+  <section class="speaker-note" data-slide="7" hidden>
+
+    <div class="ligne-titre">
+      <h1>#5 – Homogénéité / Cohérence</h1>
+      <span class="numero"><b>7</b> / 15</span>
+    </div>
+    <p class="suivante">Suivante : #6 – Gestion des erreurs</p>
+
+    <div class="speaker-content">
+      
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        <div class="notes">
+
+<p>La présentation, le graphisme, les polices, les éléments de langage, la formulation des injonctions, la taille et la disposition des objets, … restent stables d’un écran à un autre sur toute l’application. Homogénéité / Cohérence</p>
+<p>Des pop-up avec un bouton valider toujours au même endroit, toujours avec le même label, toujours avec la même couleur, idem pour les pop-up</p>
+<p>La cohérence des formes</p>
+<p>Le critère homogénéité concerne donc la cohérence globale de l’interface homme-machine. L’objectif est de respecter une logique d’utilisation constante, tant au niveau de la façon d’exécuter les commandes que de la représentation des données : le graphisme, la position des informations, le vocabulaire et le format des données doivent être cohérents d’une fenêtre à l’autre.</p>
+<p>La perte de temps générée par des incohérences est généralement mal acceptée par l’utilisateur. Or, lorsque la logique d’utilisation du logiciel est constante, aussi bien sur le plan des procédures que de la représentation, le comportement du logiciel devient prévisible : le temps de recherche de l’information diminue.</p>
+<p>L’homogénétié rend le sytème stable donc prévisible aux yeux de l’utilisateur. Le temps de recherche de l’information est donc diminué</p>
+<p><strong>Homogénéité</strong></p>
+<p><strong>Cohérence</strong></p>
+<ul>
+<li>L&rsquo;agencement des fenêtres est-il semblable (tracé régulateur) ?</li>
+<li>Les couleurs, les icônes, les éléments graphiques et les polices de caractères sont-ils utilisés de façon cohérente ?</li>
+<li>Les formats de présentation des données sont-ils constants ?</li>
+<li>Un vocabulaire uniforme est-il utilisé dans l&rsquo;ensemble des fenêtres ?</li>
+<li>Le fonctionnement de la souris est-il cohérent ?</li>
+<li>Le logiciel est-il cohérent du point de vue de son comportement ?</li>
+</ul>
+</div>
+      
+    </div>
+  </section>
+
+  
+  
+
+  <section class="speaker-note" data-slide="8" hidden>
+
+    <div class="ligne-titre">
+      <h1>#6 – Gestion des erreurs</h1>
+      <span class="numero"><b>8</b> / 15</span>
+    </div>
+    <p class="suivante">Suivante : #7 – Affordance / Signifiance</p>
+
+    <div class="speaker-content">
+      
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        <div class="notes">
+
+<p>Les sous critères sont</p>
+<p>la Protection contre les Erreurs est l’ensemble des éléments mis en place pour d’éviter à l’utilisateur de faire des erreurs, par exemple en gérant les cas extrêmes, ou encore en n’autorisant l’accès à un bouton que lorsque l’action est réellement possible.</p>
+<p>la Qualité des Messages d’Erreurs permettant à l’utilisateur  avec des messages clairs et facilement compréhensibles de connaitre la cause de l’erreur, sa nature et les moyens de correction. La place, les couleurs, les éléments graphique font également partie de ce critère. L’erreur étant déjà un moment de stress, voire vécue par l’utilisateur comme étant à la source, il est inutile de dramatiser les messages.</p>
+<p>la Correction des Erreurs, inclut tous les moyens mis à la disposition des utilisateurs pour leur permettre de corriger leurs erreurs, comme mettre en évidence un champ erroné, ou permettre d’annuler un action ou série d’actions.</p>
+<p><strong>Gestion des erreurs</strong></p>
+<ul>
+<li>Est-il possible d&rsquo;explorer le logiciel sans risque ?</li>
+<li>L&rsquo;impact des erreurs est-il minimisé ?</li>
+<li>Protection</li>
+<li>Le système offre-t-il des moyens de prévenir des erreurs (boutons grisés, liste des valeurs possibles, affichage des unités, …) ?</li>
+<li>L&rsquo;utilisateur est-il prévenu rapidement de son erreur ?</li>
+<li>L&rsquo;utilisation du clavier est-elle minimale ?</li>
+<li>L&rsquo;utilisateur est-il averti lors d&rsquo;opérations dangereuses ?</li>
+<li>Qualité des messages d&rsquo;erreurs</li>
+<li>Les messages sont-ils bien visibles ?</li>
+<li>La nature et les causes des erreurs sont-elles aisément identifiables ?</li>
+<li>Les messages sont-ils explicites concernant les moyens de corriger l&rsquo;erreur ?</li>
+<li>Correction</li>
+<li>Les erreurs peuvent-elles être facilement corrigées ?</li>
+<li>Les éléments erronés sont-ils mis en évidence ?</li>
+<li>Existe-t-il un moyen de récupérer des données détruites ?</li>
+</ul>
+</div>
+      
+    </div>
+  </section>
+
+  
+  
+
+  <section class="speaker-note" data-slide="9" hidden>
+
+    <div class="ligne-titre">
+      <h1>#7 – Affordance / Signifiance</h1>
+      <span class="numero"><b>9</b> / 15</span>
+    </div>
+    <p class="suivante">Suivante : #8 – Compatibilité</p>
+
+    <div class="speaker-content">
+      
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        <div class="notes">
+
+<p>L’affordance est la capacité d’un objet ou d’un système à évoquer son utilisation</p>
+<p>Concerne l’adéquation entre l’objet ou l’information affichée ou entrée, et son référentiel et sa fonction</p>
+<p>dans la conception des interfaces, il est pertinent de capitaliser sur les standards existants. Cela facilite la compréhension des actions que l’usager doit entreprendre dans son interaction.</p>
+<p>Signifiance des codes et dénominations</p>
+<ul>
+<li>Tous les éléments de l&rsquo;interface sont-ils facilement interprétables par l&rsquo;utilisateur ?</li>
+<li>L&rsquo;application respecte-t-elle les standards en vigueur dans le domaine d&rsquo;application ?</li>
+<li>Les abréviations et autres codages sont-ils compréhensibles ?</li>
+</ul>
+</div>
+      
+    </div>
+  </section>
+
+  
+  
+
+  <section class="speaker-note" data-slide="10" hidden>
+
+    <div class="ligne-titre">
+      <h1>#8 – Compatibilité</h1>
+      <span class="numero"><b>10</b> / 15</span>
+    </div>
+    <p class="suivante">Suivante : #8 – Compatibilité</p>
+
+    <div class="speaker-content">
+      
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        <div class="notes">
+
+<p>La compatibilité est la capacité d’une application à s’intégrer dans l’activité réelle des utilisateurs. Ce critère mesure l’adéquation de l’application avec l’environnement de travail dans lequel il est utilisé. L’objectif est de réduire le transfert de connaissances nécessaire pour passer du métier à l’application. La logique d’utilisation du système doit donc correspondre à la logique de l’utilisateur.</p>
+<p>La compatibilité consiste à prendre en compte, à tous les niveaux de la conception de l’interface homme-machine, le contexte réel d’utilisation. Lorsque l’application est adaptée à son usage, l’utilisateur s’en sert plus facilement car il répond mieux aux exigences du terrain.</p>
+<p>Il s’agit de :</p>
+<p>Parler le langage de l’utilisateur</p>
+<p>Présenter les informations de façon cohérente par rapport aux autres supports de travail</p>
+<p>Rendre compatible l’accès aux commandes avec la tâche de l’utilisateur</p>
+<p>Objectif</p>
+<p>Accorder les tâches à effectuer sur l’application avec l’activité réelle des autres utilisateurs, les autres systèmes utilisés, le contexte… Minimiser le transcodage de connaissances entre le métier et l’application. La logique d’utilisation de l’application doit correspondre à la logique de l’utilisateur.</p>
+<p>Pourquoi ?</p>
+<p>Pour faciliter l’apprentissage, la mémorisation et améliorer l’expérience utilisateur globale</p>
+<p>Comment ?</p>
+<p>Respecter les conventions de la plateforme (Windows, Mac, Androïd, iOS etc. ).</p>
+<p>Adéquation du logiciel vis-à-vis de son utilisateur :</p>
+<p>De ses habitudes de travail</p>
+<p>De son contexte (physique et social) de travail</p>
+<p>Pour rappel, ce critère est l’un des 8 critères ergonomiques de Bastien et Scapin dont voici la liste complète.</p>
+</div>
+      
+    </div>
+  </section>
+
+  
+  
+
+  <section class="speaker-note" data-slide="11" hidden>
+
+    <div class="ligne-titre">
+      <h1>#8 – Compatibilité</h1>
+      <span class="numero"><b>11</b> / 15</span>
+    </div>
+    <p class="suivante">Suivante : Checklist des critères ergonomiques (1/3)</p>
+
+    <div class="speaker-content">
+      
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        <div class="notes">
+
+<p>La compatibilité est la capacité d’une application à s’intégrer dans l’activité réelle des utilisateurs. Ce critère mesure l’adéquation de l’application avec l’environnement de travail dans lequel il est utilisé. L’objectif est de réduire le transfert de connaissances nécessaire pour passer du métier à l’application. La logique d’utilisation du système doit donc correspondre à la logique de l’utilisateur.</p>
+<p>La compatibilité consiste à prendre en compte, à tous les niveaux de la conception de l’interface homme-machine, le contexte réel d’utilisation. Lorsque l’application est adaptée à son usage, l’utilisateur s’en sert plus facilement car il répond mieux aux exigences du terrain.</p>
+<p>Il s’agit de :</p>
+<p>Parler le langage de l’utilisateur</p>
+<p>Présenter les informations de façon cohérente par rapport aux autres supports de travail</p>
+<p>Rendre compatible l’accès aux commandes avec la tâche de l’utilisateur</p>
+<p>Objectif</p>
+<p>Accorder les tâches à effectuer sur l’application avec l’activité réelle des autres utilisateurs, les autres systèmes utilisés, le contexte… Minimiser le transcodage de connaissances entre le métier et l’application. La logique d’utilisation de l’application doit correspondre à la logique de l’utilisateur.</p>
+<p>Pourquoi ?</p>
+<p>Pour faciliter l’apprentissage, la mémorisation et améliorer l’expérience utilisateur globale</p>
+<p>Comment ?</p>
+<p>Respecter les conventions de la plateforme (Windows, Mac, Androïd, iOS etc. ).</p>
+<p>Adéquation du logiciel vis-à-vis de son utilisateur :</p>
+<p>De ses habitudes de travail</p>
+<p>De son contexte (physique et social) de travail</p>
+<p>Pour rappel, ce critère est l’un des 8 critères ergonomiques de Bastien et Scapin dont voici la liste complète.</p>
+</div>
+      
+    </div>
+  </section>
+
+  
+  
+
+  <section class="speaker-note" data-slide="12" hidden>
+
+    <div class="ligne-titre">
+      <h1>Checklist des critères ergonomiques (1/3)</h1>
+      <span class="numero"><b>12</b> / 15</span>
+    </div>
+    <p class="suivante">Suivante : Checklist des critères ergonomiques (2/3)</p>
+
+    <div class="speaker-content">
+      
+        <p class="vide">Aucune note pour cette slide.</p>
+      
+    </div>
+  </section>
+
+  
+  
+
+  <section class="speaker-note" data-slide="13" hidden>
+
+    <div class="ligne-titre">
+      <h1>Checklist des critères ergonomiques (2/3)</h1>
+      <span class="numero"><b>13</b> / 15</span>
+    </div>
+    <p class="suivante">Suivante : Checklist des critères ergonomiques (3/3)</p>
+
+    <div class="speaker-content">
+      
+        <p class="vide">Aucune note pour cette slide.</p>
+      
+    </div>
+  </section>
+
+  
+  
+
+  <section class="speaker-note" data-slide="14" hidden>
+
+    <div class="ligne-titre">
+      <h1>Checklist des critères ergonomiques (3/3)</h1>
+      <span class="numero"><b>14</b> / 15</span>
+    </div>
+    <p class="suivante">Suivante : Ben Shneiderman</p>
+
+    <div class="speaker-content">
+      
+        <p class="vide">Aucune note pour cette slide.</p>
+      
+    </div>
+  </section>
+
+  
+  
+
+  <section class="speaker-note" data-slide="15" hidden>
+
+    <div class="ligne-titre">
+      <h1>Ben Shneiderman</h1>
+      <span class="numero"><b>15</b> / 15</span>
+    </div>
+    
+
+    <div class="speaker-content">
+      
+        <p class="vide">Aucune note pour cette slide.</p>
+      
+    </div>
+  </section>
+
+</main>
+
+</body>
+</html>

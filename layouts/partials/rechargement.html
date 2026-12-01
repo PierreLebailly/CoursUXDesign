@@ -1,0 +1,23 @@
+{{- /* Rechargement automatique en local (hugo server uniquement) :
+       la page compare régulièrement son numéro de génération avec celui servi ;
+       s'il a changé (site reconstruit ou serveur relancé), elle se recharge
+       en restant sur la même slide. */ -}}
+{{- if hugo.IsServer -}}
+<meta name="generation" content="{{ now.UnixNano }}">
+<script>
+(function () {
+  var moi = document.querySelector('meta[name="generation"]').content, enCours = false;
+  setInterval(function () {
+    if (enCours || document.hidden) return; enCours = true;
+    fetch(location.pathname + "?_=" + Date.now(), { cache: "no-store" })
+      .then(function (r) { return r.ok ? r.text() : null; })
+      .then(function (t) {
+        var m = t && t.match(/<meta name="generation" content="(\d+)"/);
+        if (m && m[1] !== moi) location.reload();
+      })
+      .catch(function () {})            /* serveur en cours de redémarrage : on réessaiera */
+      .then(function () { enCours = false; });
+  }, 1200);
+})();
+</script>
+{{- end -}}

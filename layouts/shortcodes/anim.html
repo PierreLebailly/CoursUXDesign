@@ -1,0 +1,25 @@
+{{- /* Animation simple entre deux états, déclenchée par Entrée / → et annulée par ←.
+
+  Image :   {{< anim src="images/fleche.png" debut="x=-300 o=0" fin="x=0 o=1" />}}
+  SVG :     {{< anim debut="y=80 o=0" fin="y=0 o=1" >}} <svg>…</svg> {{< /anim >}}
+
+  debut / fin : x, y (px par défaut, ou %, vw, vh), o (opacité 0 → 1), s (échelle), r (rotation en degrés)
+  etape  : ordre de déclenchement (1 par défaut ; même numéro = en même temps)
+  duree  : en secondes (1 par défaut)   ·   delai : en secondes (0 par défaut)
+  place  : position sur la slide, ex. place="gauche=10% haut=20% largeur=30%"
+           (sans place, l'élément reste dans le texte, là où il est écrit)
+  puis   : 3e état, joué à l'étape suivante (ex. puis="o=0" pour faire disparaître ensuite)
+           etape-puis (défaut : etape + 1) · duree-puis (défaut : duree)
+  place="image" : cale l'élément exactement sur l'image de la slide (capture, photo)
+  zone   : avec place="image", sous-zone de l'image en % (ex. zone="gauche=22% largeur=56%")
+  video  : une vidéo à la place de l'image, lancée à l'étape (ex. video="images/phi.mp4")
+  etape-puis égal à etape : le 3e état s'enchaîne juste après le 2e, sur le même clic
+  alt    : texte alternatif de l'image
+*/ -}}
+{{- /* adresse d'un fichier : avec empreinte si le partial img-url est présent, sinon telle quelle */ -}}
+{{- $avecEmpreinte := templates.Exists "_partials/img-url.html" -}}
+<div class="anim" data-debut="{{ .Get "debut" }}" data-fin="{{ .Get "fin" }}" data-etape="{{ .Get "etape" | default "1" }}" data-duree="{{ .Get "duree" | default "1" }}" data-delai="{{ .Get "delai" | default "0" }}"{{ with .Get "place" }} data-place="{{ . }}"{{ end }}{{ with .Get "zone" }} data-zone="{{ . }}"{{ end }}{{ with .Get "puis" }} data-puis="{{ . }}" data-etape-puis="{{ $.Get "etape-puis" | default (add (int ($.Get "etape" | default "1")) 1) }}" data-duree-puis="{{ $.Get "duree-puis" | default ($.Get "duree" | default "1") }}"{{ end }}>
+{{- with .Get "video" }}<video src="{{ if $avecEmpreinte }}{{ partial "img-url.html" (dict "page" $.Page "src" .) }}{{ else }}{{ . }}{{ end }}" preload="metadata" playsinline{{ with $.Get "poster" }} poster="{{ . }}"{{ end }}></video>{{ end -}}
+{{- with .Get "src" }}<img src="{{ if $avecEmpreinte }}{{ partial "img-url.html" (dict "page" $.Page "src" .) }}{{ else }}{{ . }}{{ end }}" alt="{{ $.Get "alt" | default "" }}">{{ end -}}
+{{- .Inner -}}
+</div>

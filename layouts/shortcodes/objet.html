@@ -1,0 +1,56 @@
+{{- /* Objet posé librement sur la slide, comme un objet PowerPoint : image, dessin ou zone de texte.
+  Sur une slide « scene=images/NN-fond.jpg », les positions sont en % de la slide PowerPoint (16:9).
+
+  Image / dessin : {{< objet src="images/06-objet-1.png" place="gauche=52% haut=17% largeur=50% hauteur=56%" />}}
+  Rectangle      : {{< objet place="gauche=52% haut=3% largeur=46.5% hauteur=94%" fond="rgba(255,255,255,.7)" />}}
+  Texte          : {{< objet place="gauche=52% haut=87% largeur=46% hauteur=9%" taille="36" couleur="#4472C4" align="center" >}}Mode d'emploi **XAVT**{{< /objet >}}
+
+  place     : gauche, haut, largeur, hauteur, en % de la slide
+  rotation  : en degrés, autour du centre
+  taille    : corps du texte en points PowerPoint (36 = 36 pt) · gras : corps des mots en **gras**
+  couleur   : couleur du texte · couleur-gras : couleur des mots en **gras**
+  poids     : bold = tout en gras · italique="1" · police : nom de la police
+  align     : left, center, right, justify · ancre : haut (défaut), milieu, bas
+  interligne: hauteur de ligne (1.2 par défaut) · marges : marges intérieures, comme en CSS (ex. "0.4% 0.75%")
+  sans-retour="1" : pas de retour à la ligne automatique · ombre="1" : ombre portée du texte
+  ajuster   : si le texte déborde de sa zone, il est réduit jusqu'à ce facteur au plus (ex. 0.5 = moitié)
+  apparait  : n° du clic où l'objet apparaît (→, Entrée, clic souris ; ← pour revenir en arrière)
+  disparait : n° du clic où l'objet disparaît · effet : apparition, fondu, vol-bas, vol-haut, vol-gauche, vol-droite, zoom
+  accent    : n° des clics où l'objet pulse (ex. "1 2") · chemin : déplacements "clic:dx:dy" en fraction de la slide (ex. "3:0.25:0")
+  fond      : couleur de fond · alt : texte alternatif d'une image
+
+  Les zones de texte forment la « couche texte » : touche M pour la masquer / réafficher,
+  et propriété texte-clic de la slide pour la faire apparaître au clic suivant.
+*/ -}}
+{{- $map := dict "gauche" "left" "haut" "top" "largeur" "width" "hauteur" "height" "droite" "right" "bas" "bottom" -}}
+{{- $style := "" -}}
+{{- range split (.Get "place" | default "") " " -}}
+  {{- $kv := split . "=" -}}
+  {{- if eq (len $kv) 2 -}}
+    {{- $k := index $map (index $kv 0) | default (index $kv 0) -}}
+    {{- $style = printf "%s%s:%s;" $style $k (index $kv 1) -}}
+  {{- end -}}
+{{- end -}}
+{{- with .Get "fond" }}{{ $style = printf "%sbackground:%s;" $style . }}{{ end -}}
+{{- with .Get "rotation" }}{{ $style = printf "%stransform:rotate(%sdeg);" $style . }}{{ end -}}
+{{- with .Get "couleur" }}{{ $style = printf "%scolor:%s;" $style . }}{{ end -}}
+{{- with .Get "align" }}{{ $style = printf "%stext-align:%s;" $style . }}{{ end -}}
+{{- with .Get "poids" }}{{ $style = printf "%sfont-weight:%s;" $style . }}{{ end -}}
+{{- if .Get "italique" }}{{ $style = printf "%sfont-style:italic;" $style }}{{ end -}}
+{{- with .Get "police" }}{{ $style = printf "%sfont-family:'%s',Calibri,Carlito,sans-serif;" $style . }}{{ end -}}
+{{- with .Get "taille" }}{{ $style = printf "%sfont-size:calc(%s * var(--su, 1cqw) / 9.6 * var(--ajuste, 1));" $style . }}{{ end -}}
+{{- with .Get "interligne" }}{{ $style = printf "%sline-height:%s;" $style . }}{{ end -}}
+{{- with .Get "marges" }}{{ $style = printf "%spadding:%s;" $style . }}{{ end -}}
+{{- with .Get "gras" }}{{ $style = printf "%s--objet-gras:calc(%s * var(--su, 1cqw) / 9.6 * var(--ajuste, 1));" $style . }}{{ end -}}
+{{- with .Get "couleur-gras" }}{{ $style = printf "%s--objet-gras-couleur:%s;" $style . }}{{ end -}}
+{{- if .Get "ombre" }}{{ $style = printf "%stext-shadow:calc(var(--su, 1cqw) * .2) calc(var(--su, 1cqw) * .2) calc(var(--su, 1cqw) * .25) rgba(0,0,0,.43);" $style }}{{ end -}}
+{{- $cls := slice "objet" -}}
+{{- if .Get "src" }}{{ $cls = $cls | append "objet--image" }}{{ end -}}
+{{- if .Inner }}{{ $cls = $cls | append "objet--texte" }}{{ end -}}
+{{- with .Get "ancre" }}{{ $cls = $cls | append (printf "objet--%s" .) }}{{ end -}}
+{{- if .Get "sans-retour" }}{{ $cls = $cls | append "objet--sans-retour" }}{{ end -}}
+<div class="{{ delimit $cls " " }}" style="{{ $style | safeCSS }}"{{ with .Get "ajuster" }} data-ajuster="{{ . }}"{{ end }}
+  {{- with .Get "apparait" }} data-apparait="{{ . }}"{{ end }}{{ with .Get "disparait" }} data-disparait="{{ . }}"{{ end }}{{ with .Get "effet" }} data-effet="{{ . }}"{{ end }}{{ with .Get "accent" }} data-accent="{{ . }}"{{ end }}{{ with .Get "chemin" }} data-chemin="{{ . }}"{{ end }}>
+{{- with .Get "src" }}<img src="{{ partial "img-url.html" (dict "page" $.Page "src" .) }}" alt="{{ $.Get "alt" | default "" }}">{{ end -}}
+{{- with .Inner }}{{ . | $.Page.RenderString (dict "display" "block") }}{{ end -}}
+</div>

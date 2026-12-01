@@ -1,0 +1,11 @@
+{{- /* Fil d'Ariane : UX Design / 13 · L'UX-IA / 01 · Introduction (liens) */ -}}
+<nav class="fil-slide" aria-label="Fil d'Ariane">
+  <a href="{{ site.Home.RelPermalink }}">{{ site.Home.Title }}</a>
+  {{- range .Ancestors.Reverse }}{{ if not .IsHome }}<span>/</span><a href="{{ .RelPermalink }}">{{ partial "libelle.html" . }}</a>{{ end }}{{ end -}}
+  <span>/</span><strong>{{ partial "libelle.html" . }}</strong>
+  {{- /* Adresse du tableau de bord, ouvert sur la ligne de ce sujet (/13-ux-ia/05-x/ → #ligne-13.05) */ -}}
+  {{- $num := slice -}}
+  {{- with .File }}{{ range split (strings.TrimSuffix "/" .Dir) "/" }}{{ with index (findRE `^\d+` .) 0 }}{{ $num = $num | append . }}{{ end }}{{ end }}{{ end }}
+  {{- /* lien invisible : taille-texte.js en fait un bouton dans la barre d'outils de droite */}}
+  <a class="fil-slide__tdb" href="{{ "tableau-de-bord/" | relURL }}{{ with $num }}#ligne-{{ delimit . "." }}{{ end }}" hidden></a>
+</nav>

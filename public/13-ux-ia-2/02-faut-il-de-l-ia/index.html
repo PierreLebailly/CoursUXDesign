@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Faut-il vraiment de l&#39;IA ? — UX Design — Cours Ingémédia</title>
+  <meta name="author" content="Pierre Lebailly">
+  <link href="https://fonts.googleapis.com/css?family=Roboto:100,100i,300,300i,400,400i,700,700i%7CMaitree:200,300,400,600,700&amp;subset=latin-ext" rel="stylesheet">
+  <link rel="stylesheet" href="/css/webslides.css?v=1793553485">
+  <link rel="stylesheet" href="/css/svg-icons.css?v=1793553485">
+  <link rel="stylesheet" href="/css/split-image.css?v=1793553485">
+  <link rel="stylesheet" href="/css/taille-texte.css?v=1793553485">
+  <meta name="generation" content="1793553485129233000">
+<script>
+(function () {
+  var moi = document.querySelector('meta[name="generation"]').content, enCours = false;
+  setInterval(function () {
+    if (enCours || document.hidden) return; enCours = true;
+    fetch(location.pathname + "?_=" + Date.now(), { cache: "no-store" })
+      .then(function (r) { return r.ok ? r.text() : null; })
+      .then(function (t) {
+        var m = t && t.match(/<meta name="generation" content="(\d+)"/);
+        if (m && m[1] !== moi) location.reload();
+      })
+      .catch(function () {})             
+      .then(function () { enCours = false; });
+  }, 1200);
+})();
+</script>
+</head>
+<body data-deck="/13-ux-ia-2/02-faut-il-de-l-ia/" data-speaker="/13-ux-ia-2/02-faut-il-de-l-ia/speaker.html">
+  <nav class="fil-slide" aria-label="Fil d'Ariane">
+  <a href="/">UX Design 6</a><span>/</span><a href="/13-ux-ia-2/">13 · L&#39;UX-IA 8</a><span>/</span><strong>02 · Faut-il vraiment de l&#39;IA ?</strong>
+</nav>
+
+  
+<a class="nav-chapitre nav-chapitre--prec" href="/13-ux-ia-2/01-introduction/#slide=3" hidden>
+  <span class="nav-chapitre__sens">← Chapitre précédent</span>
+  <span class="nav-chapitre__titre">13 · L&#39;UX-IA 8 / 01 · Introduction</span>
+</a>
+<a class="nav-chapitre nav-chapitre--suiv" href="/13-ux-ia-2/03-donnees-et-biais/" hidden>
+  <span class="nav-chapitre__sens">Chapitre suivant →</span>
+  <span class="nav-chapitre__titre">13 · L&#39;UX-IA 8 / 03 · Données et biais</span>
+</a>
+  <main role="main">
+    <article id="webslides">
+      
+
+
+  
+
+      
+      
+        
+        
+      
+
+      
+      <section class="bg-black" id="slide1">
+        <span class="background" style="background-image:url('/13-ux-ia-2/02-faut-il-de-l-ia/images/s01-copie.png?v=ca19c3b0de')"></span>
+        <div class="bandeau"><!-- ==================== SLIDE 1 · Faut-il vraiment de l'IA ? ==================== -->
+
+<h1 id="faut-il-vraiment-de-lia-">Faut-il vraiment de l&rsquo;IA ?</h1>
+<details class="teacher-notes">
+<summary>Notes</summary>
+<p><strong>Prompt image</strong></p>
+<p>Fichier : <code>images/s01.jpeg</code> · format 16:9</p>
+<p>Image file name: s01.jpeg — save the generated image as s01.jpeg. A humanoid robot seen from behind, standing at a crossroads in a misty landscape, facing two diverging roads with softly glowing signposts. Cover image: full-frame composition; the action may be centered, symmetrical or face-to-face. Light, airy background (soft grey, white or pale blue). Photorealistic cinematic 3D render, 16:9 widescreen aspect ratio. Realistic humanoid robots: white ceramic and brushed-metal plating, visible mechanical joints and cables, thin glowing cyan light seams. Soft volumetric lighting, shallow depth of field, high detail. No text, no letters, no logos.</p>
+</details>
+ </div>
+      </section>
+      
+      
+        
+        
+      
+
+      
+      <section class="panneau-photo panneau-photo--gauche" id="slide2">
+        <span class="background" style="background-image:url('/13-ux-ia-2/02-faut-il-de-l-ia/images/s02.jpeg?v=f7fac347f5')"></span>
+        <div class="panneau">
+<!-- ==================== SLIDE 2 · Faut-il vraiment utiliser de l'IA ? ==================== -->
+
+<h1 id="faut-il-vraiment-de-lia--1"><em><strong>Faut-il vraiment de l&rsquo;IA ?</strong></em><br><br></h1>
+<p>Une <strong>fonctionnalité IA</strong> n&rsquo;est <strong>pas automatiquement</strong> une <strong>bonne</strong> fonctionnalité <strong>UX</strong>.</p>
+<br>
+<h1 id="avant-de-demander--comment-intégrer-lia--"><em>Avant de demander</em> <br>« <em><strong>Comment intégrer l&rsquo;IA ?</strong></em> »</h1>
+<br>
+<br>
+<h1 id="plutôt-demander--quel-problème-utilisateur-cherchons-nous-à-résoudre--"><em>Plutôt demander</em> <br>« Quel <em><strong>problème utilisateur</strong></em> cherchons-nous à <em><strong>résoudre</strong></em> ? »</h1>
+<details class="teacher-notes">
+<summary>Notes</summary>
+<p><strong>À dire</strong></p>
+<p>Il faut distinguer besoin, solution et technologie. L&rsquo;IA doit apporter une valeur qui justifie son incertitude et sa complexité.</p>
+<p><strong>Exemple</strong></p>
+<p>Le tri alphabétique n&rsquo;a pas besoin d&rsquo;IA ; la détection d&rsquo;une fraude complexe peut en avoir besoin.</p>
+<p><strong>Question / relance</strong></p>
+<blockquote>
+<p>Dans quel cas une règle simple serait-elle meilleure qu&rsquo;une IA ?</p>
+</blockquote>
+<p><strong>Point d&rsquo;animation</strong></p>
+<p>Faire distinguer besoin, solution et technologie.</p>
+<p><strong>Prompt image</strong></p>
+<p>Fichier : <code>images/s02.jpeg</code> · format 16:9</p>
+<p>Image file name: s02.jpeg — save the generated image as s02.jpeg. A thoughtful UX designer and a humanoid robot sitting close to each other at the right end of a table covered with sticky notes and user interview sheets; the designer points at a sticky note placed near the center of the table while the robot waits and looks at it: the human need comes first. Composition: all the actors (people, humanoid robots, hands) are gathered close together within the right half of the frame, and the object of their action stays in that half too, reaching the center of the image at most; never place a person and a robot on opposite sides of the image, and never have figures facing or looking at each other across the frame; the whole left half, and especially its outer third, stays calm, uncluttered and softly out of focus, with a plain background, leaving free space for a text block. Light, airy background (soft grey, white or pale blue). Photorealistic cinematic 3D render, 16:9 widescreen aspect ratio. Realistic humanoid robots: white ceramic and brushed-metal plating, visible mechanical joints and cables, thin glowing cyan light seams. Soft volumetric lighting, shallow depth of field, high detail. No text, no letters, no logos.</p>
+</details>
+ </div>
+      </section>
+      
+      
+        
+        
+      
+
+      
+      <section class="panneau-photo panneau-photo--droite" id="slide3">
+        <span class="background" style="background-image:url('/13-ux-ia-2/02-faut-il-de-l-ia/images/s03.jpeg?v=dd39b9deba')"></span>
+        <div class="panneau">
+<!-- ==================== SLIDE 3 · Exercice — IA ou pas IA ? ==================== -->
+
+<h1 id="ia-ou-pas-ia-"><em><strong>IA ou pas IA ?</strong></em><br><br></h1>
+<table>
+	<thead>
+			<tr>
+					<th>Cas</th>
+					<th>IA</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>Tri alphabétique</td>
+					<td>?</td>
+			</tr>
+			<tr>
+					<td>Détection de fraude</td>
+					<td>?</td>
+			</tr>
+			<tr>
+					<td>Recommandation musicale</td>
+					<td>?</td>
+			</tr>
+			<tr>
+					<td>Calcul d&rsquo;itinéraire</td>
+					<td>?</td>
+			</tr>
+	</tbody>
+</table>
+<details class="teacher-notes">
+<summary>Notes</summary>
+<p><strong>À dire</strong></p>
+<p>Ne cherchez pas immédiatement la réponse technique. Cherchez pourquoi une technologie serait pertinente pour l&rsquo;expérience.</p>
+<p><strong>Exemple</strong></p>
+<p>Un itinéraire peut combiner règles, données historiques et modèles d&rsquo;apprentissage.</p>
+<p><strong>Question / relance</strong></p>
+<blockquote>
+<p>Est-ce que la présence d&rsquo;IA améliore réellement l&rsquo;expérience ?</p>
+</blockquote>
+<p><strong>Point d&rsquo;animation</strong></p>
+<p>Faire voter puis demander une justification.</p>
+<p><strong>Prompt image</strong></p>
+<p>Fichier : <code>images/s03.jpeg</code> · format 16:9</p>
+<p>Image file name: s03.jpeg — save the generated image as s03.jpeg. A student and a humanoid robot standing close together in the left half of the frame, facing four floating holographic panels arranged toward the center, each showing an everyday task as a simple icon-like object: an alphabetical filing cabinet, a bank card protected by a glowing shield, headphones surrounded by music notes, a map with a route; the student sorts the panels into two glowing trays near the center, one symbolized by a simple mechanical gear (rules), the other by a soft neural-network glow (AI). Composition: all the actors (people, humanoid robots, hands) are gathered close together within the left half of the frame, and the object of their action stays in that half too, reaching the center of the image at most; never place a person and a robot on opposite sides of the image, and never have figures facing or looking at each other across the frame; the whole right half, and especially its outer third, stays calm, uncluttered and softly out of focus, with a plain background, leaving free space for a text block. Light, airy background (soft grey, white or pale blue). Photorealistic cinematic 3D render, 16:9 widescreen aspect ratio. Realistic humanoid robots: white ceramic and brushed-metal plating, visible mechanical joints and cables, thin glowing cyan light seams. Soft volumetric lighting, shallow depth of field, high detail. No text, no letters, no logos.</p>
+</details>
+ </div>
+      </section>
+      
+      
+        
+        
+      
+
+      
+      <section class="split-image split-image--droite" id="slide4">
+        <figure class="split-image__media"><img src="/13-ux-ia-2/02-faut-il-de-l-ia/images/s04.jpeg?v=d83e52597e" alt=""></figure>
+        <div class="split-image__text">
+<!-- ==================== SLIDE 4 · Le piège de l'IA partout ==================== -->
+
+<h1 id="le-piège-de-lia-partout"><em><strong>Le piège de l&rsquo;IA partout</strong></em><br><br></h1>
+<p><strong>Ajouter de l&rsquo;IA</strong> peut <strong>créer</strong> :</p>
+<ul>
+<li><em>Ambiguïté.</em></li>
+<li><em>Erreurs plausibles.</em></li>
+<li><em>Surconfiance.</em></li>
+<li><em>Dépendance.</em></li>
+<li><em>Opacité.</em></li>
+<li><em>Coûts.</em></li>
+</ul>
+<details class="teacher-notes">
+<summary>Notes</summary>
+<p><strong>À dire</strong></p>
+<p>Une mauvaise UX avec de l&rsquo;IA reste une mauvaise UX, mais elle devient parfois plus difficile à comprendre et à corriger.</p>
+<p><strong>Exemple</strong></p>
+<p>Un assistant conversationnel ajouté à une interface de recherche déjà efficace.</p>
+<p><strong>Question / relance</strong></p>
+<blockquote>
+<p>Quelle fonctionnalité IA semble ajoutée uniquement parce que c&rsquo;est à la mode ?</p>
+</blockquote>
+<p><strong>Point d&rsquo;animation</strong></p>
+<p>Revenir au besoin utilisateur.</p>
+<p><strong>Prompt image</strong></p>
+<p>Fichier : <code>images/s04.jpeg</code> · format 16:9</p>
+<p>Image file name: s04.jpeg — save the generated image as s04.jpeg. A sleek mousetrap on a dark wooden floor, placed in the right half of the frame, whose bait is a glowing AI microchip; a realistic robotic hand slowly reaches down toward it from above, staying in the right half of the frame, under a dramatic spotlight. Composition: all the actors (people, humanoid robots, hands) are gathered close together within the right half of the frame, and the object of their action stays in that half too, reaching the center of the image at most; never place a person and a robot on opposite sides of the image, and never have figures facing or looking at each other across the frame; the whole left half, and especially its outer third, stays calm, uncluttered and softly out of focus, with a plain background, leaving free space for a text block. Dark moody background with teal and magenta neon rim lights. Photorealistic cinematic 3D render, 16:9 widescreen aspect ratio. Realistic humanoid robots: white ceramic and brushed-metal plating, visible mechanical joints and cables, thin glowing cyan light seams. Soft volumetric lighting, shallow depth of field, high detail. No text, no letters, no logos.</p>
+</details>
+ </div>
+      </section>
+      
+      
+        
+        
+      
+
+      
+      <section class="panneau-photo panneau-photo--droite" id="slide5">
+        <span class="background" style="background-image:url('/13-ux-ia-2/02-faut-il-de-l-ia/images/s05.jpeg?v=090c161b0d')"></span>
+        <div class="panneau">
+<!-- ==================== SLIDE 5 · Logiciel classique versus IA ==================== -->
+
+<h1 id="logiciel-classique-vs-ia"><em><strong>Logiciel classique vs IA</strong></em><br><br></h1>
+<table>
+	<thead>
+			<tr>
+					<th>Logiciel classique</th>
+					<th>Système IA</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>Règles explicites</td>
+					<td>Comportement probabiliste</td>
+			</tr>
+			<tr>
+					<td>Résultat prévisible</td>
+					<td>Résultat dépendant des données</td>
+			</tr>
+			<tr>
+					<td>Erreur technique</td>
+					<td>Erreur plausible</td>
+			</tr>
+			<tr>
+					<td>Fonctionnement stable</td>
+					<td>Évolution possible</td>
+			</tr>
+	</tbody>
+</table>
+<details class="teacher-notes">
+<summary>Notes</summary>
+<p><strong>À dire</strong></p>
+<p>La plupart des systèmes réels combinent règles, bases de données, modèles statistiques et modèles génératifs.</p>
+<p><strong>Exemple</strong></p>
+<p>Un formulaire peut utiliser des règles classiques pour vérifier le format et une IA pour détecter une anomalie.</p>
+<p><strong>Question / relance</strong></p>
+<blockquote>
+<p>Quelles parties d&rsquo;un produit relèvent de règles et lesquelles pourraient relever de l&rsquo;IA ?</p>
+</blockquote>
+<p><strong>Point d&rsquo;animation</strong></p>
+<p>Faire identifier les différents mécanismes.</p>
+<p><strong>Prompt image</strong></p>
+<p>Fichier : <code>images/s05.jpeg</code> · format 16:9</p>
+<p>Image file name: s05.jpeg — save the generated image as s05.jpeg. Two small scenes side by side, separated by a thin vertical line of light: at the left edge, a precise clockwork machine with gears and straight conveyor belts producing perfectly identical cubes (predictable rules); just beside it, toward the center, a humanoid robot shaping a cloud of glowing data particles into varied, slightly different forms (probabilistic behavior). Composition: all the actors (people, humanoid robots, hands) are gathered close together within the left half of the frame, and the object of their action stays in that half too, reaching the center of the image at most; never place a person and a robot on opposite sides of the image, and never have figures facing or looking at each other across the frame; the whole right half, and especially its outer third, stays calm, uncluttered and softly out of focus, with a plain background, leaving free space for a text block. Light, airy background (soft grey, white or pale blue). Photorealistic cinematic 3D render, 16:9 widescreen aspect ratio. Realistic humanoid robots: white ceramic and brushed-metal plating, visible mechanical joints and cables, thin glowing cyan light seams. Soft volumetric lighting, shallow depth of field, high detail. No text, no letters, no logos.</p>
+</details>
+ </div>
+      </section>
+      
+      
+        
+        
+      
+
+      
+      <section class="split-image split-image--droite" id="slide6">
+        <figure class="split-image__media"><img src="/13-ux-ia-2/02-faut-il-de-l-ia/images/s06.jpeg?v=9a6e4f5b43" alt=""></figure>
+        <div class="split-image__text">
+<!-- ==================== SLIDE 6 · Une nouvelle question UX ==================== -->
+
+<h1 id="nouvelle-question-ux"><em><strong>Nouvelle question UX</strong></em><br><br></h1>
+<h2 id="avant-lia"><em>Avant l&rsquo;IA</em></h2>
+<blockquote>
+<p><strong>Comment</strong> l&rsquo;<strong>utilisateur</strong> <strong>utilise</strong>-t-il la <strong>fonctionnalité</strong> ?</p>
+</blockquote>
+<h2 id="avec-lia"><em>Avec l&rsquo;IA</em></h2>
+<blockquote>
+<p>Que se passe-t-il <strong>quand le système se trompe</strong>, hésite, apprend ou agit ?</p>
+</blockquote>
+<details class="teacher-notes">
+<summary>Notes</summary>
+<p><strong>À dire</strong></p>
+<p>Le happy path ne suffit plus. Le designer doit concevoir les situations limites.</p>
+<p><strong>Exemple</strong></p>
+<p>Un assistant de voyage comprend mal une destination et réserve un billet dans la mauvaise ville.</p>
+<p><strong>Question / relance</strong></p>
+<blockquote>
+<p>Quelle est la pire chose qui puisse arriver si l&rsquo;IA se trompe ?</p>
+</blockquote>
+<p><strong>Point d&rsquo;animation</strong></p>
+<p>Classer les réponses par gravité.</p>
+<p><strong>Prompt image</strong></p>
+<p>Fichier : <code>images/s06.jpeg</code> · format 16:9</p>
+<p>Image file name: s06.jpeg — save the generated image as s06.jpeg. A humanoid robot stopping in front of a road barrier with flashing orange warning lights on a rainy night road, looking uncertain; the robot stands in the right half of the frame and the barrier extends toward the center, reflections on the wet asphalt. Composition: all the actors (people, humanoid robots, hands) are gathered close together within the right half of the frame, and the object of their action stays in that half too, reaching the center of the image at most; never place a person and a robot on opposite sides of the image, and never have figures facing or looking at each other across the frame; the whole left half, and especially its outer third, stays calm, uncluttered and softly out of focus, with a plain background, leaving free space for a text block. Dark moody background with teal and magenta neon rim lights. Photorealistic cinematic 3D render, 16:9 widescreen aspect ratio. Realistic humanoid robots: white ceramic and brushed-metal plating, visible mechanical joints and cables, thin glowing cyan light seams. Soft volumetric lighting, shallow depth of field, high detail. No text, no letters, no logos.</p>
+</details>
+ </div>
+      </section>
+      
+      
+        
+        
+      
+
+      
+      <section class="panneau-photo panneau-photo--droite" id="slide7">
+        <span class="background" style="background-image:url('/13-ux-ia-2/02-faut-il-de-l-ia/images/s07.jpeg?v=036afc248f')"></span>
+        <div class="panneau">
+<!-- ==================== SLIDE 7 · Le nouveau rôle du designer ==================== -->
+
+<h1 id="le-nouveau-rôle-du-designer"><em><strong>Le nouveau rôle du designer</strong></em><br><br></h1>
+<p>Le <strong>designer conçoit aussi</strong> :</p>
+<ul>
+<li><em>Les attentes.</em></li>
+<li><em>L&rsquo;incertitude.</em></li>
+<li><em>Le feedback.</em></li>
+<li><em>Le contrôle.</em></li>
+<li><em>La récupération.</em></li>
+<li><em>Le comportement du système.</em></li>
+</ul>
+<details class="teacher-notes">
+<summary>Notes</summary>
+<p><strong>À dire</strong></p>
+<p>Le designer intervient désormais sur des comportements qui n&rsquo;étaient pas toujours visibles dans une interface classique.</p>
+<p><strong>Exemple</strong></p>
+<p>Les guidelines Microsoft HAX invitent à concevoir les capacités, limites, erreurs, apprentissages et corrections du système.</p>
+<p><strong>Question / relance</strong></p>
+<blockquote>
+<p>Quelle décision sur le comportement de l&rsquo;IA relève clairement du designer ?</p>
+</blockquote>
+<p><strong>Point d&rsquo;animation</strong></p>
+<p>Relier les réponses aux rôles UX, produit, data et ingénierie.</p>
+<p><strong>Prompt image</strong></p>
+<p>Fichier : <code>images/s07.jpeg</code> · format 16:9</p>
+<p>Image file name: s07.jpeg — save the generated image as s07.jpeg. A UX designer and a humanoid robot standing close together in the left half of the frame; the designer sketches interface wireframes on a large tablet while the robot projects holographic variations of the screens floating toward the center; the designer clearly leads the work. Composition: all the actors (people, humanoid robots, hands) are gathered close together within the left half of the frame, and the object of their action stays in that half too, reaching the center of the image at most; never place a person and a robot on opposite sides of the image, and never have figures facing or looking at each other across the frame; the whole right half, and especially its outer third, stays calm, uncluttered and softly out of focus, with a plain background, leaving free space for a text block. Light, airy background (soft grey, white or pale blue). Photorealistic cinematic 3D render, 16:9 widescreen aspect ratio. Realistic humanoid robots: white ceramic and brushed-metal plating, visible mechanical joints and cables, thin glowing cyan light seams. Soft volumetric lighting, shallow depth of field, high detail. No text, no letters, no logos.</p>
+</details> </div>
+      </section> 
+
+    </article>
+  </main>
+  <script src="/js/webslides.min.js?v=1793553485"></script>
+<script>window.ws = new WebSlides({minWheelDelta: 40 ,scrollWait: 450 ,slideOffset: 50 ,});</script>
+<script defer src="/js/svg-icons.js?v=1793553485"></script>
+
+  <script defer src="/js/speaker-sync.js?v=1793553485"></script>
+  <script defer src="/js/ajuste-texte.js?v=1793553485"></script>
+  <script defer src="/js/taille-texte.js?v=1793553485"></script>
+  <script defer src="/js/notes-nav.js?v=1793553485"></script>
+  <script defer src="/js/anim.js?v=1793553485"></script>
+</body>
+</html>

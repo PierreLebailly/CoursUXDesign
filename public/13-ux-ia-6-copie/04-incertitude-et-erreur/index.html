@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Incertitude et erreur — UX Design — Cours Ingémédia</title>
+  <meta name="author" content="Pierre Lebailly">
+  <link href="https://fonts.googleapis.com/css?family=Roboto:100,100i,300,300i,400,400i,700,700i%7CMaitree:200,300,400,600,700&amp;subset=latin-ext" rel="stylesheet">
+  <link rel="stylesheet" href="/css/webslides.css?v=1793537165">
+  <link rel="stylesheet" href="/css/svg-icons.css?v=1793537165">
+  <link rel="stylesheet" href="/css/split-image.css?v=1793537165">
+  <link rel="stylesheet" href="/css/taille-texte.css?v=1793537165">
+  <meta name="generation" content="1793537165687684000">
+<script>
+(function () {
+  var moi = document.querySelector('meta[name="generation"]').content, enCours = false;
+  setInterval(function () {
+    if (enCours || document.hidden) return; enCours = true;
+    fetch(location.pathname + "?_=" + Date.now(), { cache: "no-store" })
+      .then(function (r) { return r.ok ? r.text() : null; })
+      .then(function (t) {
+        var m = t && t.match(/<meta name="generation" content="(\d+)"/);
+        if (m && m[1] !== moi) location.reload();
+      })
+      .catch(function () {})             
+      .then(function () { enCours = false; });
+  }, 1200);
+})();
+</script>
+</head>
+<body data-deck="/13-ux-ia-6-copie/04-incertitude-et-erreur/" data-speaker="/13-ux-ia-6-copie/04-incertitude-et-erreur/speaker.html">
+  <nav class="fil-slide" aria-label="Fil d'Ariane">
+  <a href="/">UX Design 6</a><span>/</span><a href="/13-ux-ia-6-copie/">13 · L&#39;UX-IA 6</a><span>/</span><strong>04 · Incertitude et erreur</strong>
+</nav>
+
+  
+<a class="nav-chapitre nav-chapitre--prec" href="/13-ux-ia-6-copie/03-donnees-et-biais/#slide=6" hidden>
+  <span class="nav-chapitre__sens">← Chapitre précédent</span>
+  <span class="nav-chapitre__titre">13 · L&#39;UX-IA 6 / 03 · Données et biais</span>
+</a>
+<a class="nav-chapitre nav-chapitre--suiv" href="/13-ux-ia-6-copie/05-anthropomorphisme/" hidden>
+  <span class="nav-chapitre__sens">Chapitre suivant →</span>
+  <span class="nav-chapitre__titre">13 · L&#39;UX-IA 6 / 05 · Anthropomorphisme et relation</span>
+</a>
+  <main role="main">
+    <article id="webslides">
+      
+
+
+  
+
+      
+      
+        
+        
+      
+
+      
+      <section class="bg-black" id="slide1">
+        <span class="background" style="background-image:url('/13-ux-ia-6-copie/04-incertitude-et-erreur/images/s01.jpeg?v=e8c82fccd1')"></span>
+        <div class="bandeau"><!-- ==================== SLIDE 1 · Incertitude et erreur ==================== -->
+
+<h1 id="incertitude-et-erreur">Incertitude et erreur</h1>
+<details class="teacher-notes">
+<summary>Notes</summary>
+<p><strong>Prompt image</strong></p>
+<p>Fichier : <code>images/s01.jpeg</code> · format 16:9</p>
+<p>Image file name: s01.jpeg — save the generated image as s01.jpeg. Inside a grand natural-history museum hall, a humanoid robot curator proudly unveils, on a marble pedestal under a spotlight, a life-size chimera it has confidently reconstructed: the elegant body of a stag topped with the calm, realistic head of a middle-aged man, flawlessly rendered, perfectly lit and utterly convincing at first glance, yet plainly wrong. Subtle clues betray the error: one antler grows out of the man&rsquo;s ear, a front hoof ends in human fingers, faint glowing digital glitch fragments flicker along the seam of the neck. The robot pulls away a velvet drape with a satisfied, confident gesture, a small holographic seal of approval floating above the pedestal; around it, mounted skeletons and display cases fade into soft shadow. A plausible, fluent, convincing… and false creation. Cover image: full-frame composition; the action may be centered, symmetrical or face-to-face. Warm natural light, soft golden tones, deep museum shadows. Photorealistic cinematic 3D render, 16:9 widescreen aspect ratio. Realistic humanoid robots: white ceramic and brushed-metal plating, visible mechanical joints and cables, thin glowing cyan light seams. Soft volumetric lighting, shallow depth of field, high detail. No text, no letters, no logos, no labels on the display cases.</p>
+</details>
+ </div>
+      </section>
+      
+      
+        
+        
+      
+
+      
+      <section class="panneau-photo panneau-photo--gauche" id="slide2">
+        <span class="background" style="background-image:url('/13-ux-ia-6-copie/04-incertitude-et-erreur/images/s02.jpeg?v=04de81f43d')"></span>
+        <div class="panneau">
+<!-- ==================== SLIDE 2 · L'IA peut se tromper ==================== -->
+
+<h1 id="lia-peut-se-tromper">L&rsquo;IA peut se tromper</h1>
+<p>Une sortie peut être :</p>
+<ul>
+<li>Plausible.</li>
+<li>Fluide.</li>
+<li>Convaincante.</li>
+<li>Fausse.</li>
+</ul>
+<details class="teacher-notes">
+<summary>Notes</summary>
+<p><strong>À dire</strong></p>
+<p>Une erreur crédible est souvent plus dangereuse qu&rsquo;une erreur absurde.</p>
+<p><strong>Exemple</strong></p>
+<p>Une référence bibliographique inexistante mais parfaitement présentée.</p>
+<p><strong>Question / relance</strong></p>
+<blockquote>
+<p>Qu&rsquo;est-ce qui vous fait douter d&rsquo;une réponse de ChatGPT ?</p>
+</blockquote>
+<p><strong>Point d&rsquo;animation</strong></p>
+<p>Lister les signaux de doute.</p>
+<p><strong>Prompt image</strong></p>
+<p>Fichier : <code>images/s02.jpeg</code> · format 16:9</p>
+<p>Image file name: s02.jpeg — save the generated image as s02.jpeg. In a bright desert, a humanoid robot and a traveler stand close together in the right half of the frame; the robot confidently shows a holographic map, and the path it points to leads toward the center, to a mirage shimmering in the heat haze. Composition: all the actors (people, humanoid robots, hands) are gathered close together within the right half of the frame, and the object of their action stays in that half too, reaching the center of the image at most; never place a person and a robot on opposite sides of the image, and never have figures facing or looking at each other across the frame; the whole left half, and especially its outer third, stays calm, uncluttered and softly out of focus, with a plain background, leaving free space for a text block. Warm natural light, soft golden tones. Photorealistic cinematic 3D render, 16:9 widescreen aspect ratio. Realistic humanoid robots: white ceramic and brushed-metal plating, visible mechanical joints and cables, thin glowing cyan light seams. Soft volumetric lighting, shallow depth of field, high detail. No text, no letters, no logos.</p>
+</details>
+ </div>
+      </section>
+      
+      
+        
+        
+      
+
+      
+      <section class="panneau-photo panneau-photo--droite" id="slide3">
+        <span class="background" style="background-image:url('/13-ux-ia-6-copie/04-incertitude-et-erreur/images/s03.jpeg?v=dcf540f8eb')"></span>
+        <div class="panneau">
+<!-- ==================== SLIDE 3 · Concevoir l'incertitude ==================== -->
+
+<h1 id="concevoir-lincertitude">Concevoir l&rsquo;incertitude</h1>
+<ul>
+<li>Limites explicites.</li>
+<li>Alternatives.</li>
+<li>Sources.</li>
+<li>Clarification.</li>
+<li>Vérification.</li>
+<li>Niveau de confiance adapté.</li>
+</ul>
+<details class="teacher-notes">
+<summary>Notes</summary>
+<p><strong>À dire</strong></p>
+<p>L&rsquo;incertitude doit aider à décider. Un score numérique peut donner une fausse précision.</p>
+<p><strong>Exemple</strong></p>
+<p>Proposer deux interprétations et demander à l&rsquo;utilisateur de préciser son intention.</p>
+<p><strong>Question / relance</strong></p>
+<blockquote>
+<p>« 82 % de confiance » : utile dans quel contexte ?</p>
+</blockquote>
+<p><strong>Point d&rsquo;animation</strong></p>
+<p>Comparer santé, création, administration et divertissement.</p>
+<p><strong>Prompt image</strong></p>
+<p>Fichier : <code>images/s03.jpeg</code> · format 16:9</p>
+<p>Image file name: s03.jpeg — save the generated image as s03.jpeg. A humanoid robot and a person standing close together in the left half of the frame; the robot holds a holographic compass whose needle wavers, translucent probability clouds and alternative routes float toward the center, and the person compares the options. Composition: all the actors (people, humanoid robots, hands) are gathered close together within the left half of the frame, and the object of their action stays in that half too, reaching the center of the image at most; never place a person and a robot on opposite sides of the image, and never have figures facing or looking at each other across the frame; the whole right half, and especially its outer third, stays calm, uncluttered and softly out of focus, with a plain background, leaving free space for a text block. Dark moody background with teal and magenta neon rim lights. Photorealistic cinematic 3D render, 16:9 widescreen aspect ratio. Realistic humanoid robots: white ceramic and brushed-metal plating, visible mechanical joints and cables, thin glowing cyan light seams. Soft volumetric lighting, shallow depth of field, high detail. No text, no letters, no logos.</p>
+</details>
+ </div>
+      </section>
+      
+      
+        
+        
+      
+
+      
+      <section class="panneau-photo panneau-photo--gauche" id="slide4">
+        <span class="background" style="background-image:url('/13-ux-ia-6-copie/04-incertitude-et-erreur/images/s04.jpeg?v=b4bf0b0b66')"></span>
+        <div class="panneau">
+<!-- ==================== SLIDE 4 · L'erreur devient une interaction ==================== -->
+
+<h1 id="lerreur-devient-une-interaction">L&rsquo;erreur devient une interaction</h1>
+<h2 id="-détecter">→ Détecter</h2>
+<h2 id="-comprendre">→ Comprendre</h2>
+<h2 id="-corriger">→ Corriger</h2>
+<h2 id="-récupérer">→ Récupérer</h2>
+<h2 id="-apprendre">→ Apprendre</h2>
+<details class="teacher-notes">
+<summary>Notes</summary>
+<p><strong>À dire</strong></p>
+<p>Une erreur IA doit devenir un parcours de récupération.</p>
+<p><strong>Exemple</strong></p>
+<p>Une IA classe un document dans la mauvaise catégorie et permet de corriger cette catégorie.</p>
+<p><strong>Question / relance</strong></p>
+<blockquote>
+<p>Quel contrôle donneriez-vous à l&rsquo;utilisateur ?</p>
+</blockquote>
+<p><strong>Point d&rsquo;animation</strong></p>
+<p>Faire dessiner un parcours d&rsquo;erreur.</p>
+<p><strong>Prompt image</strong></p>
+<p>Fichier : <code>images/s04.jpeg</code> · format 16:9</p>
+<p>Image file name: s04.jpeg — save the generated image as s04.jpeg. A humanoid robot and a person standing close together in the right half of the frame, correcting a mistake together on a large glass board that extends toward the center: the robot erases a glowing wrong line while the person draws the right one. Composition: all the actors (people, humanoid robots, hands) are gathered close together within the right half of the frame, and the object of their action stays in that half too, reaching the center of the image at most; never place a person and a robot on opposite sides of the image, and never have figures facing or looking at each other across the frame; the whole left half, and especially its outer third, stays calm, uncluttered and softly out of focus, with a plain background, leaving free space for a text block. Light, airy background (soft grey, white or pale blue). Photorealistic cinematic 3D render, 16:9 widescreen aspect ratio. Realistic humanoid robots: white ceramic and brushed-metal plating, visible mechanical joints and cables, thin glowing cyan light seams. Soft volumetric lighting, shallow depth of field, high detail. No text, no letters, no logos.</p>
+</details>
+ </div>
+      </section>
+      
+      
+        
+        
+      
+
+      
+      <section class="panneau-photo panneau-photo--droite" id="slide5">
+        <span class="background" style="background-image:url('images/s05.jpeg')"></span>
+        <div class="panneau">
+<!-- ==================== SLIDE 5 · Exemple — Transaction suspecte ==================== -->
+
+<h1 id="exemple--transaction-suspecte">Exemple — Transaction suspecte</h1>
+<p>Au lieu de :</p>
+<blockquote>
+<p>Transaction refusée.</p>
+</blockquote>
+<p>Préférer :</p>
+<ul>
+<li>Raison compréhensible.</li>
+<li>Incertitude.</li>
+<li>Action alternative.</li>
+<li>Possibilité de contestation.</li>
+</ul>
+<details class="teacher-notes">
+<summary>Notes</summary>
+<p><strong>À dire</strong></p>
+<p>Il faut fournir suffisamment d&rsquo;informations pour agir sans révéler inutilement des détails sensibles.</p>
+<p><strong>Exemple</strong></p>
+<p>« Cette transaction est inhabituelle pour votre compte. Vérifiez le montant et le commerçant. »</p>
+<p><strong>Question / relance</strong></p>
+<blockquote>
+<p>Que faut-il expliquer, et que vaut-il mieux ne pas afficher ?</p>
+</blockquote>
+<p><strong>Point d&rsquo;animation</strong></p>
+<p>Distinguer transparence, sécurité et confidentialité.</p>
+<p><strong>Prompt image</strong></p>
+<p>Fichier : <code>images/s05.jpeg</code> · format 16:9</p>
+<p>Image file name: s05.jpeg — save the generated image as s05.jpeg. A café counter: in the left half of the frame, a payment terminal shows a gentle orange alert icon, a customer&rsquo;s hand holds a bank card, and a small robotic assistant arm right next to it offers an alternative option on a second screen toward the center. Composition: all the actors (people, humanoid robots, hands) are gathered close together within the left half of the frame, and the object of their action stays in that half too, reaching the center of the image at most; never place a person and a robot on opposite sides of the image, and never have figures facing or looking at each other across the frame; the whole right half, and especially its outer third, stays calm, uncluttered and softly out of focus, with a plain background, leaving free space for a text block. Warm natural light, soft golden tones. Photorealistic cinematic 3D render, 16:9 widescreen aspect ratio. Realistic humanoid robots: white ceramic and brushed-metal plating, visible mechanical joints and cables, thin glowing cyan light seams. Soft volumetric lighting, shallow depth of field, high detail. No text, no letters, no logos.</p>
+</details>
+ </div>
+      </section> 
+
+    </article>
+  </main>
+  <script src="/js/webslides.min.js?v=1793537165"></script>
+<script>window.ws = new WebSlides({minWheelDelta: 40 ,scrollWait: 450 ,slideOffset: 50 ,});</script>
+<script defer src="/js/svg-icons.js?v=1793537165"></script>
+
+  <script defer src="/js/speaker-sync.js?v=1793537165"></script>
+  <script defer src="/js/ajuste-texte.js?v=1793537165"></script>
+  <script defer src="/js/taille-texte.js?v=1793537165"></script>
+  <script defer src="/js/notes-nav.js?v=1793537165"></script>
+  <script defer src="/js/anim.js?v=1793537165"></script>
+</body>
+</html>

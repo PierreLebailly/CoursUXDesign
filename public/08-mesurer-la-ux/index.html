@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>if (window.self !== window.top) document.documentElement.classList.add("apercu");</script>
+  <title>Mesurer la UX — UX Design — Cours Ingémédia</title>
+  <meta name="author" content="Pierre Lebailly">
+  <link href="https://fonts.googleapis.com/css?family=Roboto:100,100i,300,300i,400,400i,700,700i%7CMaitree:200,300,400,600,700&amp;subset=latin-ext" rel="stylesheet">
+  <link rel="stylesheet" href="/css/webslides.css?v=1795017118">
+  <link rel="stylesheet" href="/css/svg-icons.css?v=1795017118">
+  <link rel="stylesheet" href="/css/split-image.css?v=1795017118">
+  <link rel="stylesheet" href="/css/taille-texte.css?v=1795017118">
+  <meta name="generation" content="1795017118434848000">
+<script>
+(function () {
+  var moi = document.querySelector('meta[name="generation"]').content, enCours = false;
+  setInterval(function () {
+    if (enCours || document.hidden) return; enCours = true;
+    fetch(location.pathname + "?_=" + Date.now(), { cache: "no-store" })
+      .then(function (r) { return r.ok ? r.text() : null; })
+      .then(function (t) {
+        var m = t && t.match(/<meta name="generation" content="(\d+)"/);
+        if (m && m[1] !== moi) location.reload();
+      })
+      .catch(function () {})             
+      .then(function () { enCours = false; });
+  }, 1200);
+})();
+</script>
+</head>
+<body data-deck="/08-mesurer-la-ux/" data-speaker="/08-mesurer-la-ux/speaker.html" data-source="08-mesurer-la-ux/index.md">
+  <nav class="fil-slide" aria-label="Fil d'Ariane">
+  <a href="/">UX Design 6</a><span>/</span><strong>08 · Mesurer la UX</strong>
+  <a class="fil-slide__tdb" href="/tableau-de-bord/#ligne-08" hidden></a>
+</nav>
+
+  
+<a class="nav-chapitre nav-chapitre--prec" href="/07-qualifier-la-ux/#slide=15" hidden>
+  <span class="nav-chapitre__sens">← Chapitre précédent</span>
+  <span class="nav-chapitre__titre">07 · Qualifier la UX</span>
+</a>
+<a class="nav-chapitre nav-chapitre--suiv" href="/09-processus-et-outils-ux/" hidden>
+  <span class="nav-chapitre__sens">Chapitre suivant →</span>
+  <span class="nav-chapitre__titre">09 · Processus et outils UX</span>
+</a>
+  <main role="main">
+    <article id="webslides">
+      
+
+
+  
+
+      
+      
+        
+        
+      
+
+      
+      <section class="bg-black" id="slide1">
+        <span class="background" style="background-image:url('/08-mesurer-la-ux/images/01-couverture.jpg?v=89475bf8be')"></span>
+        <div class="bandeau"><!-- ==================== SLIDE 1 · Mesurer la UX · Pierre LEBAILLY, UX Designer - 07/2024 ==================== -->
+
+<h1 id="mesurer-la-ux"><span class="titre-num">08 · </span><strong>Mesurer la UX</strong></h1>
+<p><em><strong>Pierre LEBAILLY, UX Designer - 07/2024</strong></em></p>
+ </div>
+      </section>
+      
+      
+        
+        
+      
+
+      
+      <section class="scene-ppt" id="slide2">
+        <div class="scene"><img class="scene__fond" src="/08-mesurer-la-ux/images/02-fond.jpg?v=b856626442" alt="">
+        <div class="scene__texte">
+<!-- ==================== SLIDE 2 · Critères quantitatifs · En sus des guides heuristiques et… ==================== -->
+
+<p><div class="objet objet--image" style="left:1.41%;top:3.06%;width:46.56%;height:93.89%;"><img src="/08-mesurer-la-ux/images/02-objet-1.png?v=c29cff5ec8" alt="Rectangle 11"></div>
+
+<div class="objet objet--texte" style="left:1.43%;top:6.44%;width:46.55%;height:87.78%;color:#FFFFFF;font-family:&#39;Calibri &#39;,Calibri,Carlito,sans-serif;font-size:calc(32 * var(--su, 1cqw) / 9.6 * var(--ajuste, 1));--objet-gras:calc(44 * var(--su, 1cqw) / 9.6 * var(--ajuste, 1));--objet-gras-couleur:#50C3B9;" data-ajuster="0.75"><p><strong>Critères quantitatifs</strong> <br>
+<span style="font-size:0.88em"> </span> <br>
+En sus des guides heuristiques et <strong>après mise en production</strong><span style="font-size:1.22em">,</span> il est important de <strong>mesurer la UX pour l’améliorer en permanence</strong><span style="font-size:1.22em">,</span> comme on surveille une pression d’huile, ou encore la température d’un moteur.</p>
+</div>
+</p>
+<details class="teacher-notes">
+<summary>Notes</summary>
+<p>Il est impossible de se satisfaire des guide heuristique, et des normes. L’utilisation au quotidien est différente d’un test d’un jour. De plus</p>
+</details>
+ </div></div>
+      </section>
+      
+      
+        
+        
+      
+
+      
+      <section class="scene-ppt" id="slide3">
+        <div class="scene"><img class="scene__fond" src="/08-mesurer-la-ux/images/03-fond.jpg?v=a1bc7d2f9c" alt="">
+        <div class="scene__texte">
+<!-- ==================== SLIDE 3 · Temps moyen consacré à la tâche ==================== -->
+
+<p><div class="objet objet--image" style="left:1.41%;top:3.06%;width:46.56%;height:93.89%;"><img src="/08-mesurer-la-ux/images/03-objet-1.png?v=c29cff5ec8" alt="Rectangle 11"></div>
+
+<div class="objet objet--texte" style="left:1.55%;top:6.44%;width:46.43%;height:87.78%;color:#FFFFFF;font-family:&#39;Calibri &#39;,Calibri,Carlito,sans-serif;font-size:calc(32 * var(--su, 1cqw) / 9.6 * var(--ajuste, 1));--objet-gras:calc(44 * var(--su, 1cqw) / 9.6 * var(--ajuste, 1));--objet-gras-couleur:#50C3B9;" data-ajuster="0.75"><p><strong>Temps moyen consacré à la tâche</strong> <br>
+<span style="font-size:0.62em"> </span> <br>
+Mesure indiquant le <strong>temps</strong> d’un <strong>utilisateur</strong> à <strong>accomplir</strong> une <strong>tâche</strong> spécifique. En général, plus la <strong>UX</strong> est <strong>bonne</strong><span style="font-size:1.31em;font-weight:700">,</span> plus les <strong>utilisateurs</strong> peuvent <strong>accomplir</strong> une tâche <strong>rapidement</strong><span style="font-size:1.31em;font-weight:700">.</span></p>
+</div>
+</p>
+ </div></div>
+      </section>
+      
+      
+        
+        
+      
+
+      
+      <section class="scene-ppt" id="slide4">
+        <div class="scene"><img class="scene__fond" src="/08-mesurer-la-ux/images/04-fond.jpg?v=d8cb3a76d0" alt="">
+        <div class="scene__texte">
+<!-- ==================== SLIDE 4 · Taux d'occurrence d'erreurs ==================== -->
+
+<p><div class="objet objet--image" style="left:1.41%;top:3.06%;width:46.56%;height:93.89%;"><img src="/08-mesurer-la-ux/images/04-objet-1.png?v=c29cff5ec8" alt="Rectangle 11"></div>
+
+<div class="objet objet--texte" style="left:1.55%;top:6.44%;width:46.43%;height:79.43%;color:#FFFFFF;font-family:&#39;Calibri &#39;,Calibri,Carlito,sans-serif;font-size:calc(32 * var(--su, 1cqw) / 9.6 * var(--ajuste, 1));--objet-gras:calc(44 * var(--su, 1cqw) / 9.6 * var(--ajuste, 1));--objet-gras-couleur:#50C3B9;" data-ajuster="0.75"><p><strong>Taux d&rsquo;occurrence d&rsquo;erreurs</strong> <br>
+  <br>
+Méthode de <strong>mise en évidence</strong> des <strong>erreurs courantes</strong> commises par les utilisateurs, permettant d&rsquo;optimiser davantage votre logiciel pour réduire ces erreurs.</p>
+</div>
+</p>
+<details class="teacher-notes">
+<summary>Notes</summary>
+<p><a href="https://lamanu.fr/webdesign-les-lois-a-connaitre-pour-reussir-son-ux-design/" target="_blank" rel="noopener noreferrer">https://lamanu.fr/webdesign-les-lois-a-connaitre-pour-reussir-son-ux-design/</a></p>
+<p>qu&rsquo;avec 5 utilisateurs, vous trouverez 84% des problèmes d&rsquo;UX dans une interface donnée.</p>
+<p>27 -&gt; 99%</p>
+<p><a href="https://blog.ferpection.com/fr/5-utilisateurs-suffisent-ils-vraiment" target="_blank" rel="noopener noreferrer">https://blog.ferpection.com/fr/5-utilisateurs-suffisent-ils-vraiment</a></p>
+</details>
+ </div></div>
+      </section>
+      
+      
+        
+        
+      
+
+      
+      <section class="scene-ppt" id="slide5">
+        <div class="scene"><img class="scene__fond" src="/08-mesurer-la-ux/images/05-fond.jpg?v=b19d6ee4dd" alt="">
+        <div class="scene__texte">
+<!-- ==================== SLIDE 5 · Taux d'adoption · Mesure indiquant le nombre d'utilisateurs… ==================== -->
+
+<p><div class="objet objet--image" style="left:1.41%;top:3.06%;width:46.56%;height:93.89%;"><img src="/08-mesurer-la-ux/images/05-objet-1.png?v=c29cff5ec8" alt="Rectangle 11"></div>
+
+<div class="objet objet--texte" style="left:1.55%;top:6.44%;width:46.43%;height:91.10%;color:#FFFFFF;font-family:&#39;Calibri &#39;,Calibri,Carlito,sans-serif;font-size:calc(32 * var(--su, 1cqw) / 9.6 * var(--ajuste, 1));--objet-gras:calc(44 * var(--su, 1cqw) / 9.6 * var(--ajuste, 1));--objet-gras-couleur:#50C3B9;" data-ajuster="0.75"><p><strong>Taux d&rsquo;adoption</strong> <br>
+  <br>
+<strong>Mesure</strong> indiquant le <strong>nombre</strong> d&rsquo;<strong>utilisateurs gagnés</strong> sur une <strong>période</strong> donnée. Il peut être utile de mesurer le taux d&rsquo;adoption lorsque vous mettez en œuvre de nouvelles fonctionnalités, afin de savoir si cette fonctionnalité a un impact positif ou négatif.</p>
+</div>
+</p>
+ </div></div>
+      </section>
+      
+      
+        
+        
+      
+
+      
+      <section class="scene-ppt" id="slide6">
+        <div class="scene"><img class="scene__fond" src="/08-mesurer-la-ux/images/06-fond.jpg?v=894743663a" alt="">
+        <div class="scene__texte">
+<!-- ==================== SLIDE 6 · Taux de rétention · Mesure informant du pourcentage… ==================== -->
+
+<p><div class="objet objet--image" style="left:1.41%;top:3.06%;width:46.56%;height:93.89%;"><img src="/08-mesurer-la-ux/images/06-objet-1.png?v=c29cff5ec8" alt="Rectangle 11"></div>
+
+<div class="objet objet--texte" style="left:1.55%;top:6.44%;width:46.43%;height:88.38%;color:#FFFFFF;font-family:&#39;Calibri &#39;,Calibri,Carlito,sans-serif;font-size:calc(32 * var(--su, 1cqw) / 9.6 * var(--ajuste, 1));--objet-gras:calc(44 * var(--su, 1cqw) / 9.6 * var(--ajuste, 1));--objet-gras-couleur:#50C3B9;" data-ajuster="0.75"><p><strong>Taux de rétention</strong> <br>
+<span style="font-size:0.62em"> </span> <br>
+Mesure informant du <strong>pourcentage</strong> <strong>d&rsquo;utilisateurs</strong> qui <strong>continuent</strong> à utiliser votre <strong>produit</strong> à <strong>long</strong> <strong>terme</strong><span style="font-size:1.12em;font-weight:700">.</span> En l&rsquo;utilisant pour déterminer le comportement des utilisateurs sur une période d&rsquo;une semaine, d&rsquo;un mois, de trois mois, de six mois, et ainsi de suite, vous pouvez déterminer votre UX.</p>
+</div>
+</p>
+ </div></div>
+      </section>
+      
+      
+        
+        
+      
+
+      
+      <section class="scene-ppt" id="slide7">
+        <div class="scene"><img class="scene__fond" src="/08-mesurer-la-ux/images/07-fond.jpg?v=98a50cb498" alt="">
+        <div class="scene__texte">
+<!-- ==================== SLIDE 7 · Net Promoter Score (NPS) ==================== -->
+
+<p><div class="objet objet--image" style="left:1.41%;top:3.06%;width:46.56%;height:93.89%;"><img src="/08-mesurer-la-ux/images/07-objet-1.png?v=c29cff5ec8" alt="Rectangle 11"></div>
+
+<div class="objet objet--texte" style="left:1.55%;top:6.44%;width:46.43%;height:92.92%;color:#FFFFFF;font-family:&#39;Calibri &#39;,Calibri,Carlito,sans-serif;font-size:calc(32 * var(--su, 1cqw) / 9.6 * var(--ajuste, 1));--objet-gras:calc(44 * var(--su, 1cqw) / 9.6 * var(--ajuste, 1));--objet-gras-couleur:#50C3B9;" data-ajuster="0.75"><p><strong>Net Promoter Score</strong> <span style="font-size:1.25em;color:#50C3B9;font-weight:700">(NPS)</span> <br>
+<span style="font-size:0.88em"> </span> <br>
+Mesure permet aux utilisateurs de répondre à la question suivante : Sur une <strong>échelle</strong> de <strong>un à dix</strong>, où dix signifie &ldquo;très probable&rdquo; et un signifie &ldquo;peu probable&rdquo;, <strong>Dans quelle mesure est-il probable que vous recommandiez ce produit à quelqu&rsquo;un d&rsquo;autre ?</strong></p>
+</div>
+</p>
+<details class="teacher-notes">
+<summary>Notes</summary>
+<p><a href="https://www.guest-suite.com/blog/nps-net-promoter-score" target="_blank" rel="noopener noreferrer">https://www.guest-suite.com/blog/nps-net-promoter-score</a></p>
+</details>
+ </div></div>
+      </section>
+      
+      
+        
+        
+      
+
+      
+      <section class="scene-ppt" id="slide8">
+        <div class="scene"><img class="scene__fond" src="/08-mesurer-la-ux/images/08-fond.jpg?v=36692080d0" alt="">
+        <div class="scene__texte">
+<!-- ==================== SLIDE 8 · Satisfaction des clients (CSAT) ==================== -->
+
+<p><div class="objet objet--image" style="left:1.41%;top:3.06%;width:46.56%;height:93.89%;"><img src="/08-mesurer-la-ux/images/08-objet-1.png?v=c29cff5ec8" alt="Rectangle 11"></div>
+
+<div class="objet objet--texte" style="left:1.55%;top:6.44%;width:46.43%;height:90.53%;color:#FFFFFF;font-family:&#39;Calibri &#39;,Calibri,Carlito,sans-serif;font-size:calc(32 * var(--su, 1cqw) / 9.6 * var(--ajuste, 1));line-height:0.96;--objet-gras:calc(44 * var(--su, 1cqw) / 9.6 * var(--ajuste, 1));--objet-gras-couleur:#50C3B9;" data-ajuster="0.75"><p><strong>Satisfaction des clients</strong> <span style="font-size:1.25em;color:#50C3B9;font-weight:700">(CSAT)</span> <br>
+<span style="font-size:1.25em"> </span> <br>
+<strong>Mesure</strong> demandant aux utilisateurs sur une <strong>échelle de 0 à 100</strong> à quel point ils sont <strong>satisfaits</strong> d&rsquo;un <strong>produit</strong><span style="font-weight:700">.</span> <br>
+  <br>
+Par la suite, les scores à quantifier en pourcentage <br>
+  <br>
+CSAT (Customer Satisfaction)</p>
+</div>
+</p>
+ </div></div>
+      </section>
+      
+      
+        
+        
+      
+
+      
+      <section class="scene-ppt" id="slide9">
+        <div class="scene"><img class="scene__fond" src="/08-mesurer-la-ux/images/09-fond.jpg?v=b5c83e8fd2" alt="">
+        <div class="scene__texte">
+<!-- ==================== SLIDE 9 · Echelle de convivialité ==================== -->
+
+<p><div class="objet objet--image" style="left:1.41%;top:3.06%;width:73.12%;height:93.89%;"><img src="/08-mesurer-la-ux/images/09-objet-1.png?v=895513490f" alt="Rectangle 11"></div>
+
+<div class="objet objet--image" style="left:67.54%;top:75.07%;width:6.99%;height:8.54%;"><img src="/08-mesurer-la-ux/images/09-objet-2.png?v=603cbe6648" alt="Rectangle 9"></div>
+
+<div class="objet objet--texte" style="left:1.55%;top:6.44%;width:46.43%;height:91.97%;color:#FFFFFF;font-family:&#39;Calibri &#39;,Calibri,Carlito,sans-serif;font-size:calc(32 * var(--su, 1cqw) / 9.6 * var(--ajuste, 1));line-height:0.96;--objet-gras:calc(44 * var(--su, 1cqw) / 9.6 * var(--ajuste, 1));--objet-gras-couleur:#50C3B9;" data-ajuster="0.75"><p><strong>Echelle de convivialité</strong> <br>
+<span style="font-size:0.62em"> </span> <br>
+<strong>System Usability Scale</strong> <span style="font-size:0.88em;color:#50C3B9">(S.U.S)</span> <br>
+Questionnaire ayant pour objectif de déterminer le niveau de satisfaction des utilisateurs d’un service ou d’un produit logiciel. <br>
+  <br>
+Sous forme de 10 questions, où les utilisateurs ont le choix de répondre sur une échelle allant de &ldquo;fortement en désaccord&rdquo; à &ldquo;fortement d&rsquo;accord&rdquo;.</p>
+</div>
+
+<div class="objet objet--image" style="left:67.58%;top:75.14%;width:6.99%;height:8.61%;"><img src="/08-mesurer-la-ux/images/09-objet-3.png?v=8b23175454" alt="Objet 5"></div>
+</p>
+ </div></div>
+      </section>
+      
+      
+        
+        
+      
+
+      
+      <section class="scene-ppt" id="slide10">
+        <div class="scene"><img class="scene__fond" src="/08-mesurer-la-ux/images/10-fond.jpg?v=3fcbc066a0" alt="">
+        <div class="scene__texte">
+<!-- ==================== SLIDE 10 · Score d’Utilisabilité du Système ==================== -->
+
+<p><div class="objet objet--image" style="left:9.96%;top:9.31%;width:76.64%;height:69.03%;"><img src="/08-mesurer-la-ux/images/10-objet-1.png?v=c72fbe0887" alt="Espace réservé du contenu 3"></div>
+
+<div class="objet objet--image" style="left:26.29%;top:31.94%;width:12.23%;height:9.44%;"><img src="/08-mesurer-la-ux/images/10-objet-2.png?v=1dd776cfb0" alt="ZoneTexte 14"></div>
+
+<div class="objet objet--texte objet--sans-retour" style="left:26.31%;top:31.97%;width:12.20%;height:9.42%;text-align:center;font-size:calc(18 * var(--su, 1cqw) / 9.6 * var(--ajuste, 1));" data-ajuster="0.75"><p>Pire interface <br>
+imaginable</p>
+</div>
+
+<div class="objet objet--image" style="left:34.84%;top:58.13%;width:8.91%;height:5.49%;"><img src="/08-mesurer-la-ux/images/10-objet-3.png?v=5d1b92aa69" alt="ZoneTexte 15"></div>
+
+<div class="objet objet--texte objet--sans-retour" style="left:34.85%;top:58.17%;width:8.89%;height:5.39%;font-size:calc(18 * var(--su, 1cqw) / 9.6 * var(--ajuste, 1));" data-ajuster="0.75"><p>Médiocre</p>
+</div>
+
+<div class="objet objet--image" style="left:46.64%;top:58.13%;width:7.23%;height:5.49%;"><img src="/08-mesurer-la-ux/images/10-objet-4.png?v=db9db92d4f" alt="ZoneTexte 16"></div>
+
+<div class="objet objet--texte objet--sans-retour" style="left:46.65%;top:58.17%;width:7.20%;height:5.39%;font-size:calc(18 * var(--su, 1cqw) / 9.6 * var(--ajuste, 1));" data-ajuster="0.75"><p>Correct</p>
+</div>
+
+<div class="objet objet--image" style="left:60.74%;top:58.13%;width:4.57%;height:5.49%;"><img src="/08-mesurer-la-ux/images/10-objet-5.png?v=19c18d4fff" alt="ZoneTexte 18"></div>
+
+<div class="objet objet--texte objet--sans-retour" style="left:60.78%;top:58.17%;width:4.54%;height:5.39%;font-size:calc(18 * var(--su, 1cqw) / 9.6 * var(--ajuste, 1));" data-ajuster="0.75"><p>Bon</p>
+</div>
+
+<div class="objet objet--image" style="left:69.96%;top:57.78%;width:16.64%;height:9.44%;"><img src="/08-mesurer-la-ux/images/10-objet-6.png?v=133d65b5b1" alt="ZoneTexte 19"></div>
+
+<div class="objet objet--texte objet--sans-retour" style="left:69.99%;top:57.81%;width:16.60%;height:9.42%;text-align:right;font-size:calc(18 * var(--su, 1cqw) / 9.6 * var(--ajuste, 1));" data-ajuster="0.75"><p>Meilleure interface <br>
+imaginable</p>
+</div>
+
+<div class="objet objet--image" style="left:68.91%;top:25.49%;width:8.44%;height:5.42%;"><img src="/08-mesurer-la-ux/images/10-objet-7.png?v=ce819353f5" alt="ZoneTexte 21"></div>
+
+<div class="objet objet--texte objet--sans-retour" style="left:68.93%;top:25.53%;width:8.38%;height:5.39%;font-size:calc(18 * var(--su, 1cqw) / 9.6 * var(--ajuste, 1));" data-ajuster="0.75"><p>Excellent</p>
+</div>
+
+<div class="objet objet--image" style="left:65.16%;top:69.10%;width:12.42%;height:5.83%;"><img src="/08-mesurer-la-ux/images/10-objet-8.png?v=6ba63a5ded" alt="ZoneTexte 23"></div>
+
+<div class="objet objet--texte objet--sans-retour" style="left:65.18%;top:69.10%;width:12.39%;height:5.83%;color:#FFFFFF;font-weight:bold;font-size:calc(20 * var(--su, 1cqw) / 9.6 * var(--ajuste, 1));" data-ajuster="0.75"><p>ACCEPTABLE</p>
+</div>
+
+<div class="objet objet--image" style="left:49.26%;top:69.24%;width:10.16%;height:5.83%;"><img src="/08-mesurer-la-ux/images/10-objet-9.png?v=92e4e4f327" alt="ZoneTexte 24"></div>
+
+<div class="objet objet--texte objet--sans-retour" style="left:49.29%;top:69.23%;width:10.12%;height:5.83%;color:#FFFFFF;font-weight:bold;font-size:calc(20 * var(--su, 1cqw) / 9.6 * var(--ajuste, 1));" data-ajuster="0.75"><p>PASSABLE</p>
+</div>
+
+<div class="objet objet--image" style="left:22.42%;top:69.24%;width:17.11%;height:5.83%;"><img src="/08-mesurer-la-ux/images/10-objet-10.png?v=a1c8b985c0" alt="ZoneTexte 25"></div>
+
+<div class="objet objet--texte objet--sans-retour" style="left:22.46%;top:69.23%;width:17.04%;height:5.83%;color:#FFFFFF;font-weight:bold;font-size:calc(20 * var(--su, 1cqw) / 9.6 * var(--ajuste, 1));" data-ajuster="0.75"><p>NON ACCEPTABLE</p>
+</div>
+
+<div class="objet objet--image" style="left:0.00%;top:0.00%;width:100.00%;height:100.00%;"><img src="/08-mesurer-la-ux/images/10-objet-11.jpg?v=f47f9f8539" alt="Image 26"></div>
+
+<div class="objet objet--image" style="left:19.92%;top:8.75%;width:59.57%;height:78.19%;"><img src="/08-mesurer-la-ux/images/10-objet-12.png?v=35f90b13dc" alt="Forme libre : forme 2"></div>
+
+<div class="objet objet--image" style="left:19.73%;top:8.12%;width:51.25%;height:15.97%;"><img src="/08-mesurer-la-ux/images/10-objet-13.png?v=7cd97ad96a" alt="Forme libre : forme 7"></div>
+
+<div class="objet objet--texte objet--sans-retour" style="left:28.03%;top:11.82%;width:34.41%;height:6.73%;transform:rotate(353.83deg);color:#595959;font-weight:bold;font-size:calc(24 * var(--su, 1cqw) / 9.6 * var(--ajuste, 1));" data-ajuster="0.75"><p>Score d’Utilisabilité du Système</p>
+</div>
+
+<div class="objet objet--image" style="left:24.45%;top:20.07%;width:50.98%;height:56.11%;"><img src="/08-mesurer-la-ux/images/10-objet-14.png?v=b3f2fa0ce4" alt="Image 9"></div>
+</p>
+ </div></div>
+      </section>
+      
+      
+        
+        
+      
+
+      
+      <section class="scene-ppt" id="slide11">
+        <div class="scene"><img class="scene__fond" src="/08-mesurer-la-ux/images/11-fond.jpg?v=3fcbc066a0" alt="">
+        <div class="scene__texte">
+<!-- ==================== SLIDE 11 · EXEMPLES · Excellent · Pire interface ==================== -->
+
+<p><div class="objet objet--image" style="left:9.96%;top:9.31%;width:76.64%;height:69.03%;"><img src="/08-mesurer-la-ux/images/11-objet-1.png?v=c72fbe0887" alt="Espace réservé du contenu 3"></div>
+
+<div class="objet objet--image" style="left:26.29%;top:31.94%;width:12.23%;height:9.44%;"><img src="/08-mesurer-la-ux/images/11-objet-2.png?v=1dd776cfb0" alt="ZoneTexte 14"></div>
+
+<div class="objet objet--texte objet--sans-retour" style="left:26.31%;top:31.97%;width:12.20%;height:9.42%;text-align:center;font-size:calc(18 * var(--su, 1cqw) / 9.6 * var(--ajuste, 1));" data-ajuster="0.75"><p>Pire interface <br>
+imaginable</p>
+</div>
+
+<div class="objet objet--image" style="left:34.84%;top:58.13%;width:8.91%;height:5.49%;"><img src="/08-mesurer-la-ux/images/11-objet-3.png?v=5d1b92aa69" alt="ZoneTexte 15"></div>
+
+<div class="objet objet--texte objet--sans-retour" style="left:34.85%;top:58.17%;width:8.89%;height:5.39%;font-size:calc(18 * var(--su, 1cqw) / 9.6 * var(--ajuste, 1));" data-ajuster="0.75"><p>Médiocre</p>
+</div>
+
+<div class="objet objet--image" style="left:46.64%;top:58.13%;width:7.23%;height:5.49%;"><img src="/08-mesurer-la-ux/images/11-objet-4.png?v=db9db92d4f" alt="ZoneTexte 16"></div>
+
+<div class="objet objet--texte objet--sans-retour" style="left:46.65%;top:58.17%;width:7.20%;height:5.39%;font-size:calc(18 * var(--su, 1cqw) / 9.6 * var(--ajuste, 1));" data-ajuster="0.75"><p>Correct</p>
+</div>
+
+<div class="objet objet--image" style="left:60.74%;top:58.13%;width:4.57%;height:5.49%;"><img src="/08-mesurer-la-ux/images/11-objet-5.png?v=19c18d4fff" alt="ZoneTexte 18"></div>
+
+<div class="objet objet--texte objet--sans-retour" style="left:60.78%;top:58.17%;width:4.54%;height:5.39%;font-size:calc(18 * var(--su, 1cqw) / 9.6 * var(--ajuste, 1));" data-ajuster="0.75"><p>Bon</p>
+</div>
+
+<div class="objet objet--image" style="left:69.96%;top:57.78%;width:16.64%;height:9.44%;"><img src="/08-mesurer-la-ux/images/11-objet-6.png?v=133d65b5b1" alt="ZoneTexte 19"></div>
+
+<div class="objet objet--texte objet--sans-retour" style="left:69.99%;top:57.81%;width:16.60%;height:9.42%;text-align:right;font-size:calc(18 * var(--su, 1cqw) / 9.6 * var(--ajuste, 1));" data-ajuster="0.75"><p>Meilleure interface <br>
+imaginable</p>
+</div>
+
+<div class="objet objet--image" style="left:68.91%;top:25.49%;width:8.44%;height:5.42%;"><img src="/08-mesurer-la-ux/images/11-objet-7.png?v=ce819353f5" alt="ZoneTexte 21"></div>
+
+<div class="objet objet--texte objet--sans-retour" style="left:68.93%;top:25.53%;width:8.38%;height:5.39%;font-size:calc(18 * var(--su, 1cqw) / 9.6 * var(--ajuste, 1));" data-ajuster="0.75"><p>Excellent</p>
+</div>
+
+<div class="objet objet--image" style="left:65.16%;top:69.10%;width:12.42%;height:5.83%;"><img src="/08-mesurer-la-ux/images/11-objet-8.png?v=6ba63a5ded" alt="ZoneTexte 23"></div>
+
+<div class="objet objet--texte objet--sans-retour" style="left:65.18%;top:69.10%;width:12.39%;height:5.83%;color:#FFFFFF;font-weight:bold;font-size:calc(20 * var(--su, 1cqw) / 9.6 * var(--ajuste, 1));" data-ajuster="0.75"><p>ACCEPTABLE</p>
+</div>
+
+<div class="objet objet--image" style="left:49.26%;top:69.24%;width:10.16%;height:5.83%;"><img src="/08-mesurer-la-ux/images/11-objet-9.png?v=92e4e4f327" alt="ZoneTexte 24"></div>
+
+<div class="objet objet--texte objet--sans-retour" style="left:49.29%;top:69.23%;width:10.12%;height:5.83%;color:#FFFFFF;font-weight:bold;font-size:calc(20 * var(--su, 1cqw) / 9.6 * var(--ajuste, 1));" data-ajuster="0.75"><p>PASSABLE</p>
+</div>
+
+<div class="objet objet--image" style="left:22.42%;top:69.24%;width:17.11%;height:5.83%;"><img src="/08-mesurer-la-ux/images/11-objet-10.png?v=a1c8b985c0" alt="ZoneTexte 25"></div>
+
+<div class="objet objet--texte objet--sans-retour" style="left:22.46%;top:69.23%;width:17.04%;height:5.83%;color:#FFFFFF;font-weight:bold;font-size:calc(20 * var(--su, 1cqw) / 9.6 * var(--ajuste, 1));" data-ajuster="0.75"><p>NON ACCEPTABLE</p>
+</div>
+
+<div class="objet objet--image" style="left:0.00%;top:0.00%;width:100.00%;height:100.00%;"><img src="/08-mesurer-la-ux/images/11-objet-11.jpg?v=f47f9f8539" alt="Image 26"></div>
+
+<div class="objet objet--image" style="left:19.92%;top:8.75%;width:59.57%;height:78.19%;"><img src="/08-mesurer-la-ux/images/11-objet-12.png?v=35f90b13dc" alt="Forme libre : forme 2"></div>
+
+<div class="objet objet--image" style="left:19.73%;top:8.12%;width:51.25%;height:15.97%;"><img src="/08-mesurer-la-ux/images/11-objet-13.png?v=7cd97ad96a" alt="Forme libre : forme 7"></div>
+
+<div class="objet objet--texte objet--sans-retour" style="left:39.03%;top:11.82%;width:12.40%;height:6.73%;transform:rotate(353.83deg);color:#595959;font-weight:bold;font-size:calc(24 * var(--su, 1cqw) / 9.6 * var(--ajuste, 1));" data-ajuster="0.75"><p>EXEMPLES</p>
+</div>
+
+<div class="objet objet--image" style="left:24.38%;top:19.51%;width:50.39%;height:54.72%;"><img src="/08-mesurer-la-ux/images/11-objet-14.png?v=68c6d51787" alt="Espace réservé du contenu 3"></div>
+</p>
+ </div></div>
+      </section>
+      
+      
+        
+        
+      
+
+      
+      <section class="scene-ppt" id="slide12">
+        <div class="scene"><img class="scene__fond" src="/08-mesurer-la-ux/images/12-fond.jpg?v=3fcbc066a0" alt="">
+        <div class="scene__texte">
+<!-- ==================== SLIDE 12 · EXEMPLES · Excellent · Pire interface ==================== -->
+
+<p><div class="objet objet--image" style="left:9.96%;top:9.31%;width:76.64%;height:69.03%;"><img src="/08-mesurer-la-ux/images/12-objet-1.png?v=c72fbe0887" alt="Espace réservé du contenu 3"></div>
+
+<div class="objet objet--image" style="left:26.29%;top:31.94%;width:12.23%;height:9.44%;"><img src="/08-mesurer-la-ux/images/12-objet-2.png?v=1dd776cfb0" alt="ZoneTexte 14"></div>
+
+<div class="objet objet--texte objet--sans-retour" style="left:26.31%;top:31.97%;width:12.20%;height:9.42%;text-align:center;font-size:calc(18 * var(--su, 1cqw) / 9.6 * var(--ajuste, 1));" data-ajuster="0.75"><p>Pire interface <br>
+imaginable</p>
+</div>
+
+<div class="objet objet--image" style="left:34.84%;top:58.13%;width:8.91%;height:5.49%;"><img src="/08-mesurer-la-ux/images/12-objet-3.png?v=5d1b92aa69" alt="ZoneTexte 15"></div>
+
+<div class="objet objet--texte objet--sans-retour" style="left:34.85%;top:58.17%;width:8.89%;height:5.39%;font-size:calc(18 * var(--su, 1cqw) / 9.6 * var(--ajuste, 1));" data-ajuster="0.75"><p>Médiocre</p>
+</div>
+
+<div class="objet objet--image" style="left:46.64%;top:58.13%;width:7.23%;height:5.49%;"><img src="/08-mesurer-la-ux/images/12-objet-4.png?v=db9db92d4f" alt="ZoneTexte 16"></div>
+
+<div class="objet objet--texte objet--sans-retour" style="left:46.65%;top:58.17%;width:7.20%;height:5.39%;font-size:calc(18 * var(--su, 1cqw) / 9.6 * var(--ajuste, 1));" data-ajuster="0.75"><p>Correct</p>
+</div>
+
+<div class="objet objet--image" style="left:60.74%;top:58.13%;width:4.57%;height:5.49%;"><img src="/08-mesurer-la-ux/images/12-objet-5.png?v=19c18d4fff" alt="ZoneTexte 18"></div>
+
+<div class="objet objet--texte objet--sans-retour" style="left:60.78%;top:58.17%;width:4.54%;height:5.39%;font-size:calc(18 * var(--su, 1cqw) / 9.6 * var(--ajuste, 1));" data-ajuster="0.75"><p>Bon</p>
+</div>
+
+<div class="objet objet--image" style="left:69.96%;top:57.78%;width:16.64%;height:9.44%;"><img src="/08-mesurer-la-ux/images/12-objet-6.png?v=133d65b5b1" alt="ZoneTexte 19"></div>
+
+<div class="objet objet--texte objet--sans-retour" style="left:69.99%;top:57.81%;width:16.60%;height:9.42%;text-align:right;font-size:calc(18 * var(--su, 1cqw) / 9.6 * var(--ajuste, 1));" data-ajuster="0.75"><p>Meilleure interface <br>
+imaginable</p>
+</div>
+
+<div class="objet objet--image" style="left:68.91%;top:25.49%;width:8.44%;height:5.42%;"><img src="/08-mesurer-la-ux/images/12-objet-7.png?v=ce819353f5" alt="ZoneTexte 21"></div>
+
+<div class="objet objet--texte objet--sans-retour" style="left:68.93%;top:25.53%;width:8.38%;height:5.39%;font-size:calc(18 * var(--su, 1cqw) / 9.6 * var(--ajuste, 1));" data-ajuster="0.75"><p>Excellent</p>
+</div>
+
+<div class="objet objet--image" style="left:65.16%;top:69.10%;width:12.42%;height:5.83%;"><img src="/08-mesurer-la-ux/images/12-objet-8.png?v=6ba63a5ded" alt="ZoneTexte 23"></div>
+
+<div class="objet objet--texte objet--sans-retour" style="left:65.18%;top:69.10%;width:12.39%;height:5.83%;color:#FFFFFF;font-weight:bold;font-size:calc(20 * var(--su, 1cqw) / 9.6 * var(--ajuste, 1));" data-ajuster="0.75"><p>ACCEPTABLE</p>
+</div>
+
+<div class="objet objet--image" style="left:49.26%;top:69.24%;width:10.16%;height:5.83%;"><img src="/08-mesurer-la-ux/images/12-objet-9.png?v=92e4e4f327" alt="ZoneTexte 24"></div>
+
+<div class="objet objet--texte objet--sans-retour" style="left:49.29%;top:69.23%;width:10.12%;height:5.83%;color:#FFFFFF;font-weight:bold;font-size:calc(20 * var(--su, 1cqw) / 9.6 * var(--ajuste, 1));" data-ajuster="0.75"><p>PASSABLE</p>
+</div>
+
+<div class="objet objet--image" style="left:22.42%;top:69.24%;width:17.11%;height:5.83%;"><img src="/08-mesurer-la-ux/images/12-objet-10.png?v=a1c8b985c0" alt="ZoneTexte 25"></div>
+
+<div class="objet objet--texte objet--sans-retour" style="left:22.46%;top:69.23%;width:17.04%;height:5.83%;color:#FFFFFF;font-weight:bold;font-size:calc(20 * var(--su, 1cqw) / 9.6 * var(--ajuste, 1));" data-ajuster="0.75"><p>NON ACCEPTABLE</p>
+</div>
+
+<div class="objet objet--image" style="left:0.00%;top:0.00%;width:100.00%;height:100.00%;"><img src="/08-mesurer-la-ux/images/12-objet-11.jpg?v=f47f9f8539" alt="Image 26"></div>
+
+<div class="objet objet--image" style="left:19.92%;top:8.75%;width:59.57%;height:78.19%;"><img src="/08-mesurer-la-ux/images/12-objet-12.png?v=35f90b13dc" alt="Forme libre : forme 2"></div>
+
+<div class="objet objet--image" style="left:19.73%;top:8.12%;width:51.25%;height:15.97%;"><img src="/08-mesurer-la-ux/images/12-objet-13.png?v=7cd97ad96a" alt="Forme libre : forme 7"></div>
+
+<div class="objet objet--texte objet--sans-retour" style="left:39.03%;top:11.82%;width:12.40%;height:6.73%;transform:rotate(353.83deg);color:#595959;font-weight:bold;font-size:calc(24 * var(--su, 1cqw) / 9.6 * var(--ajuste, 1));" data-ajuster="0.75"><p>EXEMPLES</p>
+</div>
+
+<div class="objet objet--image" style="left:23.52%;top:15.42%;width:50.55%;height:65.90%;"><img src="/08-mesurer-la-ux/images/12-objet-14.png?v=78cd5ec9b0" alt="Espace réservé du contenu 3"></div>
+</p>
+ </div></div>
+      </section> 
+
+    </article>
+  </main>
+  <script src="/js/webslides.min.js?v=1795017118"></script>
+<script>window.ws = new WebSlides({minWheelDelta: 40 ,scrollWait: 450 ,slideOffset: 50 ,});</script>
+<script defer src="/js/svg-icons.js?v=1795017118"></script>
+
+  <script defer src="/js/speaker-sync.js?v=1795017118"></script>
+  <script defer src="/js/ajuste-texte.js?v=1795017118"></script>
+  <script defer src="/js/taille-texte.js?v=1795017118"></script>
+  <script defer src="/js/editer.js?v=1795017118"></script>
+  <script defer src="/js/notes-nav.js?v=1795017118"></script>
+  <script defer src="/js/anim.js?v=1795017118"></script>
+  <script defer src="/js/objets.js?v=1795017118"></script>
+  <script defer src="/js/derniere-lecture.js?v=1795017118"></script>
+  <div class="pied-cours">UX Design v1.2 - © 2026 Pierre Lebailly</div>
+</body>
+</html>

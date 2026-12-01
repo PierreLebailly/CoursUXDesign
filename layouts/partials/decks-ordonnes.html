@@ -1,0 +1,6 @@
+{{- /* Tous les sujets (decks) dans l'ordre de lecture du cours : chapitres puis sous-chapitres, par poids */ -}}
+{{- $out := slice -}}
+{{- range .Pages -}}
+  {{- if .IsPage }}{{ $out = $out | append . }}{{ else }}{{ range partial "decks-ordonnes.html" . }}{{ $out = $out | append . }}{{ end }}{{ end -}}
+{{- end -}}
+{{- return $out -}}

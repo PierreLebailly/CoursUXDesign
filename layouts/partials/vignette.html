@@ -1,0 +1,40 @@
+{{- /* URL de l'image de vignette d'une page, dans le même ordre de priorité que la slide 1 :
+       1) paramètre « vignette » du front matter
+       2) deck : image déclarée dans la ligne de mise en page de la 1re slide
+          (bgimage, image-*, panneau-*, capture), si le fichier existe
+       3) deck : image automatique images/s01.* (ou s1.*)
+       4) deck : première image déclarée ailleurs dans les slides
+       5) chapitre : vignette de son premier sujet */ -}}
+{{- $p := . -}}
+{{- $url := "" -}}
+{{- $motif := `(?:bgimage|image-droite|image-gauche|panneau-gauche|panneau-droite|capture)=[^ ]+` -}}
+{{- with $p.Params.vignette -}}
+  {{- $url = printf "%s%s" $p.RelPermalink . -}}
+{{- else -}}
+  {{- if $p.IsPage -}}
+    {{- /* 2) ligne de mise en page de la 1re slide */ -}}
+    {{- $premiere := index (split $p.RawContent "\n---") 0 -}}
+    {{- with index (findRE $motif $premiere 1) 0 -}}
+      {{- $v := replaceRE `^[^=]+=` "" . -}}
+      {{- $v = replaceRE `^[a-z]*\|` "" $v -}}
+      {{- with $p.Resources.Get $v }}{{ $url = partial "img-url.html" (dict "res" .) }}{{ end -}}
+    {{- end -}}
+    {{- /* 3) image automatique s01 */ -}}
+    {{- if not $url -}}
+      {{- range $p.Resources.ByType "image" -}}
+        {{- if and (not $url) (findRE `(?i)^images/s0*1([-_.]|$)` .Name) }}{{ $url = partial "img-url.html" (dict "res" .) }}{{ end -}}
+      {{- end -}}
+    {{- end -}}
+    {{- /* 4) première image déclarée ailleurs */ -}}
+    {{- if not $url }}{{ with index (findRE $motif $p.RawContent 1) 0 -}}
+      {{- $v := replaceRE `^[^=]+=` "" . -}}
+      {{- $v = replaceRE `^[a-z]*\|` "" $v -}}
+      {{- if or (hasPrefix $v "/") (hasPrefix $v "http") }}{{ $url = $v }}{{ else }}{{ $url = partial "img-url.html" (dict "page" $p "src" $v) }}{{ if eq $url $v }}{{ $url = printf "%s%s" $p.RelPermalink $v }}{{ end }}{{ end -}}
+    {{- end }}{{ end -}}
+  {{- else -}}
+    {{- range $p.RegularPagesRecursive -}}
+      {{- if not $url }}{{ $url = partial "vignette.html" . }}{{ end -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- return $url -}}

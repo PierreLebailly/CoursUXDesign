@@ -1,0 +1,16 @@
+{{- /* Images markdown avec taille individuelle :
+       ![texte](images/x.png?h=300)   -> hauteur 300 px
+       ![texte](images/x.png?w=40%)   -> largeur 40 %
+       (un nombre seul = px ; sinon l'unité donnée : rem, vh, %…) */ -}}
+{{- $u := urls.Parse .Destination -}}
+{{- $src := .Destination -}}
+{{- $style := slice -}}
+{{- if $u.RawQuery -}}
+  {{- $src = $u.Path -}}
+  {{- if $u.Scheme }}{{ $src = printf "%s://%s%s" $u.Scheme $u.Host $u.Path }}{{ end -}}
+  {{- $q := $u.Query -}}
+  {{- with $q.Get "h" }}{{ $v := cond (gt (len (findRE `^[0-9.]+$` .)) 0) (printf "%spx" .) . }}{{ $style = $style | append (printf "height:%s;width:auto;max-height:none;max-width:none" $v) }}{{ end -}}
+  {{- with $q.Get "w" }}{{ $v := cond (gt (len (findRE `^[0-9.]+$` .)) 0) (printf "%spx" .) . }}{{ $style = $style | append (printf "width:%s;height:auto;max-width:none" $v) }}{{ end -}}
+  {{- if not $style }}{{ $src = .Destination }}{{ end -}}
+{{- end -}}
+<img src="{{ $src | safeURL }}" alt="{{ .Text }}"{{ with .Title }} title="{{ . }}"{{ end }}{{ with $style }} style="{{ delimit . ";" | safeCSS }}"{{ end }}>

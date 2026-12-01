@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ .Title }} — {{ .Site.Title }}</title>
+  <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ "css/chapitres.css" | relURL }}?v={{ now.Unix }}">
+  <link rel="stylesheet" href="{{ "css/tableau-de-bord.css" | relURL }}?v={{ now.Unix }}">
+  <script defer src="{{ "js/tableau-de-bord.js" | relURL }}?v={{ now.Unix }}"></script>
+  {{ partial "rechargement.html" . }}
+</head>
+{{- /* ---------- Données du cours, calculées par Hugo ---------- */ -}}
+{{- $exclure := .Params.exclure | default slice -}}
+{{- $cles := slice -}}{{ range .Params.blocs }}{{ $cles = $cles | append .cle }}{{ end -}}
+{{- $sujets := slice -}}
+{{- range partial "decks-ordonnes.html" site.Home -}}
+  {{- with .File -}}
+  {{- $p := $.Site.GetPage .Path -}}
+  {{- $haut := index (split .Path "/") 0 -}}
+  {{- $bloc := cond $p.Parent.IsHome "racine" $haut -}}
+  {{- $num := slice -}}
+  {{- range split (strings.TrimSuffix "/" .Dir) "/" }}{{ with index (findRE `^\d+` .) 0 }}{{ $num = $num | append . }}{{ end }}{{ end -}}
+  {{- /* seuls les sujets rangés dans un dossier numéroté (01-…, 13-…/05-…) sont suivis */ -}}
+  {{- if and $num (not (in $exclure $haut)) (in $cles $bloc) -}}
+    {{- $n := len (findRE `(?m)^-{3}\s*$` $p.RawContent) | add 1 -}}
+    {{- $chap := "" -}}{{ if not $p.Parent.IsHome }}{{ $chap = $p.Parent.Title }}{{ end -}}
+    {{- $sujets = $sujets | append (dict
+          "id" (delimit $num ".")
+          "bloc" $bloc
+          "titre" $p.Title
+          "chapitre" $chap
+          "url" $p.RelPermalink
+          "slides" $n
+          "duree" ($p.Params.duree | default 0)
+          "vignette" (partial "vignette.html" $p)) -}}
+  {{- end -}}
+  {{- end -}}
+{{- end }}
+<body class="tdb">
+  <header class="entete">
+    <a class="entete__site" href="{{ "/" | relURL }}">{{ .Site.Title }}</a>
+    <nav class="fil" aria-label="Fil d'Ariane"><strong>{{ .Title }}</strong></nav>
+    <label class="tdb-auto" title="Pendant que tu présentes, la slide affichée est reportée ici automatiquement">
+      <input type="checkbox" id="tdb-auto"> Suivre la slide affichée
+    </label>
+    <button type="button" class="tdb-btn tdb-crayon" id="tdb-crayon" aria-pressed="false" title="Passer en édition pour modifier le temps prévu (E)">
+      <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M3 17.25V21h3.75L17.81 9.94l-3.75-3.75L3 17.25zm17.71-10.21a1 1 0 0 0 0-1.41l-2.34-2.34a1 1 0 0 0-1.41 0l-1.83 1.83 3.75 3.75 1.83-1.83z"/></svg>
+      <span>Modifier le temps prévu</span>
+    </button>
+    <button type="button" class="tdb-btn" id="tdb-raz">Réinitialiser</button>
+  </header>
+
+  <main class="tdb-page">
+    <div id="tdb-blocs"></div>
+    <p class="tdb-aide">
+      <strong>Comment lire :</strong> le temps prévu est réparti au prorata des slides.
+      La zone colorée montre la partie du programme couverte (chapitres faits + slides passées du chapitre en cours) ;
+      le repère orange montre le temps réellement passé (somme de la colonne « Temps passé »).
+      Repère orange <em>à droite</em> de la zone colorée = retard ; <em>à gauche</em> = avance.
+      Saisie du temps : <code>45</code>, <code>1h10</code> ou <code>1:10</code>.<br>
+      <strong>Clavier :</strong> <kbd>E</kbd> passe en édition des temps prévus, <kbd>Q</kbd> (ou <kbd>Échap</kbd>) en sort ;
+      s'il y a eu des modifications, <kbd>Entrée</kbd> les enregistre.
+    </p>
+  </main>
+
+  <script id="tdb-donnees" type="application/json">{{ dict "titre" (.Params.titre_cours | default .Site.Title) "blocs" .Params.blocs "sujets" $sujets | jsonify | safeJS }}</script>
+</body>
+</html>

@@ -1,0 +1,5 @@
+{{- /* Liens markdown : les liens vers un autre site s'ouvrent dans un nouvel onglet */ -}}
+{{- $u := urls.Parse .Destination -}}
+{{- $externe := and $u.Scheme (ne $u.Scheme "mailto") -}}
+<a href="{{ .Destination | safeURL }}"{{ with .Title }} title="{{ . }}"{{ end }}{{ if $externe }} target="_blank" rel="noopener noreferrer"{{ end }}>{{ .Text | safeHTML }}</a>
+{{- /* pas de retour à la ligne final */ -}}

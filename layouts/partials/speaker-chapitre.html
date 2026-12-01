@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Speaker — {{ .Title }}</title>
+  <link href="https://fonts.googleapis.com/css?family=Roboto:400,500,700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ "css/speaker.css" | relURL }}?v={{ now.Unix }}">
+  <link rel="stylesheet" href="{{ "css/taille-texte.css" | relURL }}?v={{ now.Unix }}">
+  <script defer src="{{ "js/taille-texte.js" | relURL }}?v={{ now.Unix }}"></script>
+  <script defer src="{{ "js/speaker-sync.js" | relURL }}?v={{ now.Unix }}"></script>
+  {{ partial "rechargement.html" . }}
+</head>
+<body class="speaker-view speaker-chapitre" data-deck="{{ (.OutputFormats.Get "html").RelPermalink }}">
+
+<aside class="marge" aria-hidden="true"><span>Speaker</span></aside>
+
+<header class="entete">
+  <span class="entete__deck">
+    {{- range .Ancestors.Reverse }}{{ if not .IsHome }}{{ partial "libelle.html" . }} / {{ end }}{{ end }}{{ partial "libelle.html" . -}}
+  </span>
+  <span class="entete__aide">Suit la fenêtre de présentation</span>
+</header>
+
+<main class="speaker-note">
+  <div class="ligne-titre">
+    <h1>{{ .Title }}</h1>
+    <span class="numero">{{ if .IsHome }}Accueil{{ else }}Chapitre{{ end }}</span>
+  </div>
+  {{ with .Description }}<p class="suivante">{{ . }}</p>{{ end }}
+
+  <div class="speaker-content">
+    {{ with .Content }}<div class="intro">{{ . }}</div>{{ end }}
+    <ol class="sommaire">
+      {{ range .Pages }}
+      <li>
+        <span class="sommaire__titre">{{ .Title }}</span>
+        <span class="sommaire__meta">
+          {{- if .IsPage }}{{ len (findRE `(?m)^-{3}\s*$` .RawContent) | add 1 }} slides
+          {{- else }}chapitre · {{ len .Pages }} sujets{{ end -}}
+        </span>
+      </li>
+      {{ end }}
+    </ol>
+  </div>
+</main>
+
+</body>
+</html>

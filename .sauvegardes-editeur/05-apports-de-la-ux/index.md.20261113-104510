@@ -1,0 +1,140 @@
+---
+title: "Apports de la UX"
+weight: 5
+type: slides
+---
+
+<!-- ==================== SLIDE 1 · Apports de la UX ==================== -->
+
+<!-- : bg=bg-black bgimage=images/01-couverture.jpg .bandeau -->
+
+# **Apports de la UX**
+
+***Pierre LEBAILLY, UX Designer - 07/2024***
+
+---
+
+<!-- ==================== SLIDE 2 · Réussite commerciale · L'ergonomie conditionne très souvent… ==================== -->
+
+<!-- : panneau-gauche=images/02-photo.jpg -->
+
+**Réussite commerciale**
+
+**L'ergonomie conditionne très souvent la réussite commerciale d'un logiciel. C'est même fréquemment un critère plus important que la technicité, le coût ou l'esthétique**
+
+---
+
+<!-- ==================== SLIDE 3 · Coûts MCO et Support · Une fonctionnalité pensée pour être… ==================== -->
+
+<!-- : panneau-gauche=images/03-photo.jpg -->
+
+**Coûts MCO et Support**
+
+Une **fonctionnalité** pensée pour être **simple** engendre du **code simple, diminue** donc les **coûts** de **maintenance,** de **formation** et de **support** Help Desk
+
+---
+
+<!-- ==================== SLIDE 4 · Confiance · Une fonctionnalité pensée pour être simple… ==================== -->
+
+<!-- : panneau-gauche=images/04-photo.jpg -->
+
+**Confiance** \
+Une **fonctionnalité** pensée pour être **simple** d’utilisation créer un **climat** de **confiance** entre l’homme et la machine. Comme un signe de la machine qui se met à la portée de l’homme.
+
+---
+
+<!-- ==================== SLIDE 5 · Productivité · Une fonctionnalité pensée pour être simple… ==================== -->
+
+<!-- : panneau-gauche=images/05-photo.jpg -->
+
+**Productivité** \
+Une **fonctionnalité** pensée pour être **simple** d’utilisation utiliser, permettra de **réaliser rapidement** la **tâche,** avec **moins de stress.** Ce qui contribue au maintien d'un climat de travail agréable.
+
+<details class="teacher-notes">
+<summary>Notes</summary>
+
+Exemple de Thales à l’école Naval à Brest qui explique qu’une fonction radar qui a couté à Thales 80% du budget du projet n’est pas utilisée et quand il demande aux utilisateurs pourquoi ils répondent :
+
+« ha ça , on a rien compris c’est compliqué à utiliser on a laisser tomber »
+
+</details>
+
+---
+
+<!-- ==================== SLIDE 6 · Productivité - corolaire ==================== -->
+
+<!-- : panneau-gauche=images/06-photo.jpg -->
+
+## **Productivité** - corolaire
+**Si quelque chose nécessite** un \
+**investissement important** de \
+temps - ou semble le faire - \
+**Il sera probablement** \
+**moins** voire pas **utilisé.**
+
+*Steve Krug, “Don’t make me think , Revisited: A Common Sense Approach to Web Usability”*
+
+<details class="teacher-notes">
+<summary>Notes</summary>
+
+Exemple de Thales à l’école Naval à Brest qui explique qu’une fonction radar qui a couté à Thales 80% du budget du projet n’est pas utilisée et quand il demande aux utilisateurs pourquoi ils répondent :
+
+« ha ça , on a rien compris c’est compliqué à utiliser on a laisser tomber »
+
+</details>
+
+---
+
+<!-- ==================== SLIDE 7 · Fidélisation · Une fonctionnalité pensée pour être simple… ==================== -->
+
+<!-- : panneau-gauche=images/07-photo.jpg -->
+
+**Fidélisation** \
+Une **fonctionnalité** pensée pour être **simple** d’utilisation, provoquant un climat de confiance, **génère** un **achat** les **yeux fermés.**
+
+---
+
+<!-- ==================== SLIDE 8 · Architecture Logiciel · Une fonctionnalité pensée pour être… ==================== -->
+
+<!-- : panneau-gauche=images/08-photo.jpg -->
+
+**Architecture Logiciel** \
+Une **fonctionnalité** pensée pour être **simple** à être utilisée **engendre** une **architecture** et un **code simple**, donc impacte positivement la maintenance.
+
+---
+
+<!-- ==================== SLIDE 9 · Réussite projet · L'ergonomie de l'interface utilisateur… ==================== -->
+
+<!-- : panneau-gauche=images/09-photo.jpg -->
+
+**Réussite projet** \
+L'**ergonomie** de l'interface utilisateur constitue souvent un **facteur** déterminant dans la **réussite** d'un **projet** informatique et son acceptation par les utilisateurs, ce critère passe fréquemment avant les aspects techniques, fonctionnalités et performances.
+
+---
+
+<!-- ==================== SLIDE 10 · Point de vue utilisateur ==================== -->
+
+<!-- : panneau-gauche=images/10-photo.jpg -->
+
+## **Point de vue utilisateur**
+\- M’aider vraiment \
+\- Ne pas complexifier ma tâche \
+\- M’aider à aller plus vite, donc me permettre à faire autre chose \
+\- Réduire voire m’éviter les erreurs \
+\- Éviter de me faire sentir la frustration «face» à l’outil \
+\- Rendre ma vie plus facile \
+\- M’aider à devenir meilleur \
+\- me faire devenir expert de l’outil
+
+---
+
+<!-- ==================== SLIDE 11 · Point de vue entreprise ==================== -->
+
+<!-- : panneau-gauche=images/11-photo.jpg -->
+
+## **Point de vue entreprise**
+\- Augmenter les ventes \
+- Augmenter la productivité \
+\- Augmenter la qualité - Réduire les coûts de non qualité \
+- Réduire les coûts de formation \
+- Réduire les coûts de support **Augmenter le retour sur investissement**

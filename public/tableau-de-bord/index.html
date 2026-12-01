@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tableau de bord — UX Design — Cours Ingémédia</title>
+  <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/chapitres.css?v=1795017118">
+  <link rel="stylesheet" href="/css/tableau-de-bord.css?v=1795017118">
+  <script defer src="/js/tableau-de-bord.js?v=1795017118"></script>
+  <meta name="generation" content="1795017118583793000">
+<script>
+(function () {
+  var moi = document.querySelector('meta[name="generation"]').content, enCours = false;
+  setInterval(function () {
+    if (enCours || document.hidden) return; enCours = true;
+    fetch(location.pathname + "?_=" + Date.now(), { cache: "no-store" })
+      .then(function (r) { return r.ok ? r.text() : null; })
+      .then(function (t) {
+        var m = t && t.match(/<meta name="generation" content="(\d+)"/);
+        if (m && m[1] !== moi) location.reload();
+      })
+      .catch(function () {})             
+      .then(function () { enCours = false; });
+  }, 1200);
+})();
+</script>
+</head>
+<body class="tdb">
+  <header class="entete">
+    <a class="entete__site" href="/">UX Design — Cours Ingémédia</a>
+    <nav class="fil" aria-label="Fil d'Ariane"><strong>Tableau de bord</strong></nav>
+    <label class="tdb-auto" title="Pendant que tu présentes, la slide affichée est reportée ici automatiquement">
+      <input type="checkbox" id="tdb-auto"> Suivre la slide affichée
+    </label>
+    <button type="button" class="tdb-btn tdb-crayon" id="tdb-crayon" aria-pressed="false" title="Passer en édition pour modifier le temps prévu (E)">
+      <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M3 17.25V21h3.75L17.81 9.94l-3.75-3.75L3 17.25zm17.71-10.21a1 1 0 0 0 0-1.41l-2.34-2.34a1 1 0 0 0-1.41 0l-1.83 1.83 3.75 3.75 1.83-1.83z"/></svg>
+      <span>Modifier le temps prévu</span>
+    </button>
+    <button type="button" class="tdb-btn" id="tdb-raz">Réinitialiser</button>
+  </header>
+
+  <main class="tdb-page">
+    <div id="tdb-blocs"></div>
+    <p class="tdb-aide">
+      <strong>Comment lire :</strong> le temps prévu est réparti au prorata des slides.
+      La zone colorée montre la partie du programme couverte (chapitres faits + slides passées du chapitre en cours) ;
+      le repère orange montre le temps réellement passé (somme de la colonne « Temps passé »).
+      Repère orange <em>à droite</em> de la zone colorée = retard ; <em>à gauche</em> = avance.
+      Saisie du temps : <code>45</code>, <code>1h10</code> ou <code>1:10</code>.<br>
+      <strong>Clavier :</strong> <kbd>E</kbd> passe en édition des temps prévus, <kbd>Q</kbd> (ou <kbd>Échap</kbd>) en sort ;
+      s'il y a eu des modifications, <kbd>Entrée</kbd> les enregistre.
+    </p>
+  </main>
+
+  <script id="tdb-donnees" type="application/json">{"blocs":[{"cle":"racine","heures":17.5,"titre":"Cours 01 à 12"},{"cle":"13-ux-ia","heures":5,"titre":"13 · UX \u0026 IA"}],"sujets":[{"bloc":"racine","chapitre":"","duree":0,"id":"01","slides":10,"titre":"Que pensent les grands designers ?","url":"/01-que-pensent-les-grands-designers/","vignette":"/01-que-pensent-les-grands-designers/images/01-le-penseur.jpg?v=fb7b1fdc86"},{"bloc":"racine","chapitre":"","duree":0,"id":"02","slides":10,"titre":"Que disent les chiffres ?","url":"/02-que-disent-les-chiffres/","vignette":"/02-que-disent-les-chiffres/images/01-couverture.jpg?v=55eb1958c5"},{"bloc":"racine","chapitre":"","duree":0,"id":"03","slides":17,"titre":"L’importance de la UX?","url":"/03-l-importance-de-la-ux/","vignette":"/03-l-importance-de-la-ux/images/01-couverture.jpg?v=c91771c896"},{"bloc":"racine","chapitre":"","duree":0,"id":"04","slides":17,"titre":"Définitions","url":"/04-definitions/","vignette":"/04-definitions/images/01-couverture.jpg?v=bc0a84f86c"},{"bloc":"racine","chapitre":"","duree":0,"id":"05","slides":11,"titre":"Apports de la UX","url":"/05-apports-de-la-ux/","vignette":"/05-apports-de-la-ux/images/01-couverture.jpg?v=855acd975e"},{"bloc":"racine","chapitre":"","duree":0,"id":"06","slides":6,"titre":"Les Piliers de la UX","url":"/06-les-piliers-de-la-ux/","vignette":"/06-les-piliers-de-la-ux/images/01-couverture.jpg?v=6cc10463cd"},{"bloc":"racine","chapitre":"","duree":0,"id":"07","slides":15,"titre":"Qualifier la UX","url":"/07-qualifier-la-ux/","vignette":"/07-qualifier-la-ux/images/01-couverture.jpg?v=00b6f2eeb0"},{"bloc":"racine","chapitre":"","duree":0,"id":"08","slides":12,"titre":"Mesurer la UX","url":"/08-mesurer-la-ux/","vignette":"/08-mesurer-la-ux/images/01-couverture.jpg?v=89475bf8be"},{"bloc":"racine","chapitre":"","duree":0,"id":"09","slides":19,"titre":"Processus et outils UX","url":"/09-processus-et-outils-ux/","vignette":"/09-processus-et-outils-ux/images/01-couverture.jpg?v=151121f3bc"},{"bloc":"racine","chapitre":"","duree":0,"id":"10","slides":60,"titre":"Connaitre l’utilisateur","url":"/10-connaitre-l-utilisateur/","vignette":"/10-connaitre-l-utilisateur/images/01-couverture.jpg?v=3b598bf527"},{"bloc":"racine","chapitre":"","duree":0,"id":"11","slides":36,"titre":"Théorie de la forme","url":"/11-theorie-de-la-forme-gestalt/","vignette":"/11-theorie-de-la-forme-gestalt/images/01-couverture.jpg?v=1239531e9f"},{"bloc":"racine","chapitre":"","duree":0,"id":"12","slides":11,"titre":"Les lois UX","url":"/12-les-lois-ux/","vignette":"/12-les-lois-ux/images/01-couverture.jpg?v=b10aa5aaa4"},{"bloc":"13-ux-ia","chapitre":"L'UX-IA 9","duree":0,"id":"13.01","slides":3,"titre":"Introduction","url":"/13-ux-ia/01-introduction/","vignette":"/13-ux-ia/01-introduction/images/s01.jpeg?v=a0ced5e617"},{"bloc":"13-ux-ia","chapitre":"L'UX-IA 9","duree":0,"id":"13.02","slides":7,"titre":"Faut-il vraiment de l'IA ?","url":"/13-ux-ia/02-faut-il-de-l-ia/","vignette":"/13-ux-ia/02-faut-il-de-l-ia/images/s01-copie.png?v=ca19c3b0de"},{"bloc":"13-ux-ia","chapitre":"L'UX-IA 9","duree":0,"id":"13.03","slides":6,"titre":"Données et biais","url":"/13-ux-ia/03-donnees-et-biais/","vignette":"/13-ux-ia/03-donnees-et-biais/images/s01.jpeg?v=eaf8831ac8"},{"bloc":"13-ux-ia","chapitre":"L'UX-IA 9","duree":0,"id":"13.04","slides":5,"titre":"Incertitude et erreur","url":"/13-ux-ia/04-incertitude-et-erreur/","vignette":"/13-ux-ia/04-incertitude-et-erreur/images/s01.jpeg?v=e8c82fccd1"},{"bloc":"13-ux-ia","chapitre":"L'UX-IA 9","duree":0,"id":"13.05","slides":12,"titre":"Anthropomorphisme et relation","url":"/13-ux-ia/05-anthropomorphisme/","vignette":"/13-ux-ia/05-anthropomorphisme/images/s01.jpeg?v=acbedbe9df"},{"bloc":"13-ux-ia","chapitre":"L'UX-IA 9","duree":0,"id":"13.06","slides":6,"titre":"Confiance et décision","url":"/13-ux-ia/06-confiance-et-decision/","vignette":"/13-ux-ia/06-confiance-et-decision/images/s01.jpeg?v=a04a39e52d"},{"bloc":"13-ux-ia","chapitre":"L'UX-IA 9","duree":0,"id":"13.07","slides":6,"titre":"Explicabilité et traçabilité","url":"/13-ux-ia/07-explicabilite-et-tracabilite/","vignette":"/13-ux-ia/07-explicabilite-et-tracabilite/images/s01.jpeg?v=386edb409e"},{"bloc":"13-ux-ia","chapitre":"L'UX-IA 9","duree":0,"id":"13.08","slides":7,"titre":"Contrôle et IA agentique","url":"/13-ux-ia/08-controle-et-ia-agentique/","vignette":"/13-ux-ia/08-controle-et-ia-agentique/images/s01.jpeg?v=65781885b0"},{"bloc":"13-ux-ia","chapitre":"L'UX-IA 9","duree":0,"id":"13.09","slides":4,"titre":"Patterns et modèle mental","url":"/13-ux-ia/09-patterns-et-modele-mental/","vignette":"/13-ux-ia/09-patterns-et-modele-mental/images/s01.jpeg?v=9f7a226746"},{"bloc":"13-ux-ia","chapitre":"L'UX-IA 9","duree":0,"id":"13.10","slides":8,"titre":"Atelier et synthèse","url":"/13-ux-ia/10-atelier-et-synthese/","vignette":"/13-ux-ia/10-atelier-et-synthese/images/s01.jpeg"}],"titre":"UX Design · cours 01 à 13"}</script>
+</body>
+</html>

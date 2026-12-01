@@ -1,0 +1,5 @@
+{{- /* « 13 · L'UX-IA » : numéro tiré du nom de dossier + titre */ -}}
+{{- $nom := "" -}}
+{{- with .File }}{{ $nom = path.Base (strings.TrimSuffix "/" .Dir) }}{{ end -}}
+{{- $num := index (findRE `^[0-9]+` $nom) 0 -}}
+{{- return (cond (ne $num nil) (printf "%s · %s" $num .Title) .Title) -}}

@@ -1,0 +1,14 @@
+{{- /* Boutons « Chapitre précédent / suivant » : affichés par JS sur la 1re / dernière slide */ -}}
+{{- $liste := partial "decks-ordonnes.html" site.Home -}}
+{{- $i := -1 -}}
+{{- range $k, $p := $liste }}{{ if eq $p.RelPermalink $.RelPermalink }}{{ $i = $k }}{{ end }}{{ end -}}
+{{- if gt $i 0 }}{{ with index $liste (sub $i 1) }}
+<a class="nav-chapitre nav-chapitre--prec" href="{{ .RelPermalink }}#slide={{ len (findRE `(?m)^-{3}\s*$` .RawContent) | add 1 }}" hidden>
+  <span class="nav-chapitre__sens">← Chapitre précédent</span>
+  <span class="nav-chapitre__titre">{{ with .Parent }}{{ if not .IsHome }}{{ partial "libelle.html" . }} / {{ end }}{{ end }}{{ partial "libelle.html" . }}</span>
+</a>{{ end }}{{ end -}}
+{{- if and (ge $i 0) (lt $i (sub (len $liste) 1)) }}{{ with index $liste (add $i 1) }}
+<a class="nav-chapitre nav-chapitre--suiv" href="{{ .RelPermalink }}" hidden>
+  <span class="nav-chapitre__sens">Chapitre suivant →</span>
+  <span class="nav-chapitre__titre">{{ with .Parent }}{{ if not .IsHome }}{{ partial "libelle.html" . }} / {{ end }}{{ end }}{{ partial "libelle.html" . }}</span>
+</a>{{ end }}{{ end -}}

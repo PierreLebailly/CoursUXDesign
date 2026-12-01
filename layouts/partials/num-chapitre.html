@@ -1,0 +1,5 @@
+{{- /* Numéro de chapitre tiré des dossiers : « 04 », ou « 13.05 » pour un sous-chapitre ; vide sinon */ -}}
+{{- $num := "" -}}
+{{- with .File }}{{ with findRE `^[0-9]+` (path.Base (strings.TrimSuffix "/" .Dir)) }}{{ $num = index . 0 }}{{ end }}{{ end -}}
+{{- if $num }}{{ with .Parent }}{{ if not .IsHome }}{{ with .File }}{{ with findRE `^[0-9]+` (path.Base (strings.TrimSuffix "/" .Dir)) }}{{ $num = printf "%s.%s" (index . 0) $num }}{{ end }}{{ end }}{{ end }}{{ end }}{{ end -}}
+{{- return $num -}}

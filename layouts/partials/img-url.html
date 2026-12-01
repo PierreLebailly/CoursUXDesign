@@ -1,0 +1,12 @@
+{{- /* Adresse d'une image du sujet + empreinte de son contenu (?v=…) :
+       quand vous remplacez une image par une autre portant le même nom,
+       l'adresse change et le navigateur affiche bien la nouvelle. */ -}}
+{{- $src := .src -}}
+{{- $r := .res -}}
+{{- if and (not $r) $src .page (not (hasPrefix $src "/")) (not (hasPrefix $src "http")) -}}
+  {{- $r = .page.Resources.Get $src -}}
+{{- end -}}
+{{- with $r -}}
+  {{- return printf "%s?v=%s" .RelPermalink (substr (md5 .Content) 0 10) -}}
+{{- end -}}
+{{- return $src -}}
