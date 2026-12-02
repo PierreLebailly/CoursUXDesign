@@ -1,0 +1,30 @@
+# ------------------------------------------------------------
+# Dépôt GitHub du cours : on ne garde que ce qu'il faut à Hugo
+# (hugo.toml, content/, layouts/, static/, themes/, archetypes/,
+#  .github/, README.md, CHANGELOG.md, LISEZMOI.md, publier.sh)
+# ------------------------------------------------------------
+
+# Généré par Hugo (GitHub le reconstruit lui-même)
+public/
+resources/
+.hugo_build.lock
+
+# Python
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+
+# Outils d'édition locaux (inutiles pour publier)
+editeur.py
+editeur-cours/
+serveurHugoUX.py
+generer-images.py
+outils/
+etat-session.json
+.sauvegardes-editeur/
+.opencode/
+
+# Contenus non publiés
+content-offline/

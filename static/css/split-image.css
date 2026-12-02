@@ -444,6 +444,14 @@
 #webslides section.textes-caches .couche-texte,
 body.textes-masques #webslides .couche-texte { opacity: 0 !important; visibility: hidden !important; }
 html.apercu #webslides section.textes-caches .couche-texte { opacity: 1 !important; visibility: visible !important; }
+/* Panneau bleu translucide (panneau-gauche / panneau-droite) : M le fait disparaître avec le texte.
+   On retire aussi son fond et son flou d'arrière-plan : certains navigateurs (Safari notamment)
+   continuent de peindre un élément à backdrop-filter même invisible. Un 2e appui sur M le rétablit. */
+body.textes-masques #webslides section.panneau-photo > .panneau {
+  opacity: 0 !important; visibility: hidden !important;
+  background: transparent !important; border-color: transparent !important; box-shadow: none !important;
+  -webkit-backdrop-filter: none !important; backdrop-filter: none !important;
+}
 .textes-badge {
   position: fixed; left: 50%; bottom: 2rem; transform: translateX(-50%); z-index: 1000;
   padding: .6rem 1.4rem; border-radius: 2rem; background: rgba(20,20,22,.8); color: #fff;

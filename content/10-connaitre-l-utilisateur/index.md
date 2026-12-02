@@ -441,7 +441,6 @@ De **mauvais** **feedbacks** ou pas de feedback créent du **bruit**.{{< /objet 
 Le cerveau réagit selon le besoin sur deux modes de pensée \
 <span style="font-size:1.17em">&nbsp;</span> \
 Les deux ayant chacun des **biais cognitifs**{{< /objet >}}
-{{< objet place="gauche=47.98% haut=76.74% largeur=52.02% hauteur=20.20%" taille="42" poids="bold" align="center" ajuster="0.75" >}}Les deux ont chacune des <span style="color:#50C3B9">biais</span> <span style="color:#50C3B9">cognitifs</span>{{< /objet >}}
 
 <details class="teacher-notes">
 <summary>Notes</summary>
@@ -475,8 +474,7 @@ Demande de l’effort \
 Lent \
 Logique \
 Indécis{{< /objet >}}
-{{< objet place="gauche=17.56% haut=73.40% largeur=14.28% hauteur=21.09%" taille="88" couleur="#FFFFFF" poids="bold" sans-retour="1" ajuster="0.75" >}}95<span style="font-size:0.5em">%</span>{{< /objet >}}
-{{< objet place="gauche=69.78% haut=76.71% largeur=8.42% hauteur=16.16%" taille="66" couleur="#FFFFFF" poids="bold" sans-retour="1" ajuster="0.75" >}}5<span style="font-size:0.67em">%</span>{{< /objet >}}
+
 {{< objet src="images/18-objet-4.png" alt="Rectangle 16" place="gauche=84.10% haut=93.06% largeur=14.53% hauteur=5.00%" />}}
 {{< objet place="gauche=84.13% haut=93.11% largeur=14.50% hauteur=4.94%" taille="16" police="NavalGroup Sans Condensed Light" sans-retour="1" ajuster="0.75" >}}Source Daniel-kahneman{{< /objet >}}
 
